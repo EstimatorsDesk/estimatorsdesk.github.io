@@ -1,0 +1,549 @@
+# EstimatorsDesk full text
+
+Updated 2026-12-31. Cite canonical URLs.
+
+
+---
+
+---
+title: "Contractor Estimating Tools and Workbooks | EstimatorsDesk"
+canonical: https://estimatorsdesk.github.io/
+description: "Free job profit autopsy, Chicago permit report, and pay-once estimating workbooks for small residential contractors. Starter, Growth, and Complete tested in Google Sheets Dec 30, 2026."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+For small residential contractors
+
+# Price the job. Keep the margin.
+
+Most small contractors do not lose money on the big line items. They lose it on unbilled extras, hours that ran long, and bids that never carried overhead. EstimatorsDesk shows you that number before you send the bid, and after the job to prove it.
+
+Free tool runs in your browser. Nothing you type is sent or saved. Workbooks are pay once, no subscription.
+
+## Built and checked, not just claimed
+
+EstimatorsDesk is built by Nick, a Preconstruction Manager, for small residential contractors. No invented reviews, no borrowed logos. The proof we can show is the work itself: real workbook screens below, formulas in the open, and dated testing notes.
+
+Testing detail, formula definitions, and honest limits are on the methodology page. Questions before you buy? Message EstimatorsDesk through Etsy.
+
+## Start free
+
+### Contractor Job Autopsy
+
+One finished job in, one verdict out: net profit after overhead, true dollars per hour including your unpaid hours, the biggest leak, and the price the next bid needs. A sample bathroom job is loaded so you see the verdict first: $904 net, $7.66 an hour, death by freebies.
+
+Run the free autopsy
+
+También en español: calculadora de ganancia real por trabajo.
+
+### Permit X-Ray: Chicago
+
+Public building permits read the way an estimator reads a bid tab: who is winning the work, where the money is, and which general contractors a sub should sell to. The Q4 2026 Chicago sample covers 1,196 permits split residential, commercial, and mixed, with the scoring formulas disclosed and all 312 chase-list rows searchable.
+
+Read the free sample
+
+Source: City of Chicago open data. Applicant-reported costs, honest limits stated on the page.
+
+## The workbooks, on screen
+
+These are real screens from the actual Growth workbook with its sample job loaded, not mockups. Yellow cells are yours to type in. Blue-wash cells calculate themselves. Blueprint bars are headings, and key numbers sit over a double rule. Type your own rate on a line and the estimate, proposal, and margin move with it.
+
+New Estimate in the Growth workbook. The sample kitchen line prices at $16,908.71 from quantity and rates in use. Change a rate and every total downstream recalculates.
+
+The Dashboard answers one question while the job runs: am I still making money on this job, right now? Contract value, cost to date, and forecast margin update from the costs you log.
+
+$19.99 list, pay once
+
+Estimate from your own rates and hand the client a clean, price-only proposal.
+
+Starter on Etsy
+
+$79 list, pay once
+
+Everything in Starter, plus job costing while the job runs: estimated vs actual, forecast margin.
+
+Growth on Etsy
+
+$149 list, pay once
+
+Everything in Growth, plus selections, allowances, alternates, and invoice tracking.
+
+Complete on Etsy
+
+Excel and Google Sheets, stated plainly: the workbooks are Excel files. The Residential Starter, Growth, and Complete files were import-tested in Google Sheets on Dec 30, 2026. Every tab opened with zero formula errors, and a typing test recalculated line, direct cost, and bid totals correctly. Other EstimatorsDesk kits have not been Sheets-tested, so we do not claim Sheets for them. Compare the three tiers or read how they were tested.
+
+## Who this is for, and who should skip it
+
+### Built for you if
+
+- You run small residential jobs and price them yourself.
+
+- You want your own rates in the estimate, not a national average.
+
+- You would rather pay once for a workbook you own than rent software every month.
+
+- You want estimated vs actual on the same job, while you can still act on it.
+
+### Skip it if
+
+- You need multi-user cloud software, CRM, or scheduling. This is a workbook, on purpose.
+
+- You want someone else to set your rates. The math is only as honest as the rates you enter.
+
+- You will not log actual costs. Job costing cannot forecast from an empty log.
+
+Source: https://estimatorsdesk.github.io/
+
+
+---
+
+---
+title: "Contractor Job Profit Calculator: Job Autopsy"
+canonical: https://estimatorsdesk.github.io/job-autopsy.html
+description: "Free contractor job profit calculator. Enter what you collected and what the job really cost. See net profit, true dollars per hour, biggest leak, and next-bid price."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+EstimatorsDesk · Free tool
+
+# What did that job really make?
+
+Run the autopsy on one finished job. Sixty seconds, your real numbers, one verdict: where the profit went, what you made per hour, and what the next bid has to be.
+
+Private by design: nothing you type is sent, saved, or tracked by this page. Close the tab and it is gone.
+
+## The job, as it actually went
+
+A sample bathroom job is loaded so you can see the verdict first. Replace every number with yours.
+
+-
+
+LineAmount
+
+Collected-
+
+Direct job cost-
+
+Gross profit-
+
+Overhead share-
+
+Extra labor hours vs estimate-
+
+Unbilled extras-
+
+## How to read this, and what to change on the next bid
+
+Gross profit is what is left after the direct cost of the job. It is not your pay. Overhead comes out of it, and so does every hour you gave the job for free. That is why a job can feel fine at the bank and still pay you badly.
+
+The next-bid price works backward from what this job really cost: direct cost divided by one minus your overhead percent minus your target net percent. It is the price this exact job needed. Use it as a floor check on similar work, then adjust for the next job's real scope.
+
+Full formulas, with the sample worked step by step, are on the methodology page.
+
+Planning math only, using numbers you enter. Not accounting, tax, legal, or estimating advice, and not a promise of profit. Check your own books and contracts before you price work.
+
+## Do this on every job, before you send the bid
+
+This page autopsies one job after the fact. The EstimatorsDesk workbooks run the same math before you bid and while the job runs: estimate from your own rates, true margin on screen, estimated vs actual job costing. Excel workbooks, pay once, no subscription. The Residential Starter, Growth, and Complete files were import-tested in Google Sheets on Dec 30, 2026 and calculated correctly.
+
+A real screen from the Growth workbook with its sample job loaded. List prices: Starter $19.99, Growth $79, Complete $149, pay once. Check Etsy for the current price and any sale.
+
+Growth Job Costing on Etsy Compare Starter, Growth, and Complete
+
+Source: https://estimatorsdesk.github.io/job-autopsy.html
+
+
+---
+
+---
+title: "Calculadora de Ganancia Real por Trabajo | EstimatorsDesk"
+canonical: https://estimatorsdesk.github.io/es/autopsia-de-trabajo.html
+description: "Calculadora gratis para contratistas: ganancia neta, d\u00f3lares reales por hora, la fuga m\u00e1s grande y el precio de la pr\u00f3xima cotizaci\u00f3n. Nada de lo que escriba sale de su navegador."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+EstimatorsDesk · Herramienta gratis
+
+# ¿Cuánto ganó ese trabajo en realidad?
+
+Haga la autopsia de un trabajo terminado. Sesenta segundos, sus números reales, un veredicto: a dónde se fue la ganancia, cuánto ganó por hora y cuánto debe ser la próxima cotización.
+
+Privado por diseño: nada de lo que escriba se envía, se guarda ni se rastrea en esta página. Cierre la pestaña y desaparece.
+
+## El trabajo, como salió en realidad
+
+Hay un trabajo de baño de ejemplo cargado para ver el veredicto primero. Reemplace cada número con el suyo.
+
+-
+
+ConceptoCantidad
+
+Cobrado-
+
+Costo directo del trabajo-
+
+Ganancia bruta-
+
+Parte de gastos generales-
+
+Horas extra vs lo estimado-
+
+Extras no cobrados-
+
+## Cómo leer esto y qué cambiar en la próxima cotización
+
+La ganancia bruta es lo que queda después del costo directo del trabajo. No es su pago. De ahí salen los gastos generales y cada hora que regaló. Por eso un trabajo puede verse bien en el banco y aun así pagarle mal.
+
+El precio de la próxima cotización sale de lo que este trabajo costó en realidad: costo directo dividido entre uno menos su porcentaje de gastos generales menos su porcentaje de ganancia neta meta. Es el precio que este trabajo necesitaba. Úselo como piso en trabajos parecidos y ajústelo al alcance real del siguiente.
+
+Las fórmulas completas, con el ejemplo calculado paso a paso, están en la página de metodología (en inglés).
+
+Solo matemática de planificación, con los números que usted ingrese. No es asesoría contable, fiscal, legal ni de estimación, ni una promesa de ganancia. Revise sus propios libros y contratos antes de poner precios.
+
+## Haga esto en cada trabajo, antes de enviar la cotización
+
+Esta página analiza un trabajo ya terminado. Los libros de EstimatorsDesk hacen la misma matemática antes de cotizar y mientras el trabajo avanza: estime con sus propias tarifas, vea el margen real en pantalla y compare lo estimado con lo real. Libros de Excel, un solo pago, sin suscripción. Los archivos residenciales Starter, Growth y Complete se probaron en Google Sheets el 30 de diciembre de 2026 y calcularon correctamente.
+
+Pantalla real del libro Growth con su trabajo de ejemplo. Precios de lista: Starter $19.99, Growth $79, Complete $149, un solo pago. Revise Etsy para el precio actual.
+
+Growth Job Costing en Etsy Comparar Starter, Growth y Complete
+
+Source: https://estimatorsdesk.github.io/es/autopsia-de-trabajo.html
+
+
+---
+
+---
+title: "Contractor Estimating Workbooks: Starter, Growth, Complete"
+canonical: https://estimatorsdesk.github.io/workbooks.html
+description: "Pay-once estimating and job costing workbooks for small residential contractors. Real screens, list prices. Starter, Growth, and Complete tested in Google Sheets Dec 30, 2026."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+Pay once, no subscription
+
+# Estimating workbooks you actually own
+
+Estimate from your own rates, see true margin on screen before you send the bid, then track estimated vs actual while the job runs. Three tiers, same math, more tracking as you grow.
+
+List prices below. Check Etsy for the current price and any sale before you buy.
+
+## Compare the three tiers
+
+StarterGrowthComplete
+
+List price, pay once$19.99$79$149
+
+Estimate from your own rates, 100 linesYesYesYes
+
+Client proposal, price only, totals that add upYesYesYes
+
+True margin shown next to markupYesYesYes
+
+Job Costs log, estimated vs actualNoYesYes
+
+Dashboard: contract value, cost to date, forecast marginEstimate viewYesYes
+
+Selections, allowances, and alternatesNoNoYes
+
+Invoice trackingNoNoYes
+
+Visible tabs677
+
+Starter on EtsyGrowth on EtsyComplete on Etsy
+
+Tab counts counted from the v4.2 files on Dec 30, 2026. Hidden support sheets (customers, projects, bid tracker, archives) sit behind the visible tabs in every tier.
+
+## Real screens, sample job loaded
+
+Every image on this page is a render of the actual workbook file with its built-in sample job, the same file a buyer downloads. Nothing is a mockup.
+
+New Estimate (Growth). Pick a category, enter quantity, and the rates in use pull from your Rates sheet. Type Your Rate on any line and your number wins for that line only.
+
+The client proposal (Starter sample). Price only, never your costs or margin, and the line prices add up to the total: $30,909.40 on the sample job.
+
+Dashboard (Growth sample). Forecast margin moves as you log costs, while you can still act on it.
+
+Job Costs (Growth). Log every cost the day it happens. That log is what keeps cost-to-date and forecast margin honest.
+
+## Excel and Google Sheets, without the fine print
+
+The workbooks are Excel files (.xlsx). On Dec 30, 2026, the Residential Starter, Growth, and Complete files were imported into Google Sheets as native Sheets and every tab was read: 13, 17, and 22 tabs, zero formula errors. A typing test in live Sheets changed one rate and the line total, direct cost, and bid price all recalculated correctly.
+
+That test covers those three Residential tiers. It does not cover every EstimatorsDesk kit, so Sheets is claimed only where it was tested. If you run desktop Excel, that is the home format. If you run Sheets, Starter, Growth, and Complete are the tested path. Detail is on the methodology page.
+
+Starter $19.99 listGrowth $79 listComplete $149 list
+
+Sold and supported through Etsy. Questions first? Message EstimatorsDesk on Etsy. Built by Nick, a Preconstruction Manager, for small residential contractors.
+
+Source: https://estimatorsdesk.github.io/workbooks.html
+
+
+---
+
+---
+title: "Chicago Building Permit Report Q4 2026 | Permit X-Ray"
+canonical: https://estimatorsdesk.github.io/permit-xray-chicago.html
+description: "Free sample: 1,196 Chicago permits Oct to Dec 2026, 739 GCs, hot neighborhoods, 69-day median processing, and the repeat-GC buyer list for subs. Scores disclosed."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+EstimatorsDesk · Permit X-Ray · Free sample report
+
+# Who is winning Chicago's renovation work?
+
+Every renovation, alteration, and new-construction permit the city issued from Oct 1 to Dec 28, 2026 with a reported cost of $25,000 to $1,000,000, read the way an estimator reads a bid tab: who won, where, at what size, and where the field is still open. Scope, stated plainly: this band includes residential remodels and new single-family work, and commercial interior renovation including Loop office work. It is not residential-only.
+
+Source: City of Chicago open data, Building Permits dataset ydr8-5enu, pulled Dec 29, 2026. Formulas and limits.
+
+### 1. Residential has no king. Commercial has a court.
+
+The top 10 residential GCs hold 13.6% of the 671 residential permits, split among 456 named firms. The top 10 commercial GCs hold 24.5% of the 330 commercial permits. Small and residential is still a neighborhood-by-neighborhood game. Commercial tenant work is more concentrated, and the names repeat.
+
+### 2. If you are a sub, your buyer list is 36 residential names and 26 commercial names.
+
+96.6% of these permits name the general contractor. 36 GCs pulled three or more residential permits in the window and 26 pulled three or more commercial. Those firms are buying trade labor and materials right now, and the workbook ranks every one of them by permits, dollars, and median job size, with a segment filter so you work one market at a time.
+
+### 3. Residential permits are the slow ones. Sell accordingly.
+
+Median time from application to issued permit: 82 days residential, 37 days commercial, 69 days overall. A signed residential job is not a started job. Cash-flow plans that ignore the permit clock are how good contractors go broke busy.
+
+## Residential GC leaderboard (top 15 of 456 named on residential permits)
+
+Permit mix and the mention count sit next to every scope label on purpose. A firm building new houses will mention porches and decks on every permit. That does not make it a porch company, and the table no longer lets it read that way. "Single-family mention" means the words appear in the description. "New single-family" also requires a new-construction permit type, so a remodel of an existing home never wears a new-build label.
+
+General contractorPermits Reported $*Median job*Permit mix Most-mentioned scopeLast permit
+
+MK Construction Builders19$6,261,340$375,000New 17; Renovation 2Garage / coach house (17 of 19)2026-12-22
+
+Real View DD15$11,750,000$800,000New 15Porch / deck (15 of 15)2026-12-11
+
+TBI Contractors13$2,900,000$50,000New 3; Renovation 10Single-family mention (10 of 13)2026-12-02
+
+Frackiel Builders Incorporated9$309,500$32,000Renovation 9Porch / deck (9 of 9)2026-12-11
+
+Romero S Construction Service7$1,905,000$400,000New 4; Renovation 3Basement (4 of 7)2026-11-16
+
+Next Generation Builders7$520,000$70,000Renovation 7Basement (7 of 7)2026-12-11
+
+Urban Rooftops6$235,000$30,000Renovation 6Porch / deck (6 of 6)2026-12-17
+
+Metro General Contractors5$2,888,000$600,000New 5New single-family (5 of 5)2026-11-24
+
+Airoom5$992,000$254,000Renovation 5Single-family mention (5 of 5)2026-12-11
+
+Chicago Restoration Group5$770,000$150,000Renovation 5Basement (5 of 5)2026-12-11
+
+Chicago Roof Deck Garden5$175,000$30,000Renovation 5Porch / deck (4 of 5)2026-11-25
+
+Bachula Development4$3,012,750$724,875New 4Basement (4 of 4)2026-12-18
+
+VIP Heating Cooling4$2,000,000$500,000New 4No scope keyword in descriptions2026-11-23
+
+Fargo Group4$1,750,000$500,000New 3; Renovation 1Porch / deck (3 of 4)2026-12-14
+
+Danny S Construction Group4$1,480,000$375,000New 4New single-family (3 of 4)2026-12-01
+
+## Commercial GC leaderboard (top 10 of 195 named on commercial permits)
+
+General contractorPermits Reported $*Median job*Permit mix Most-mentioned scopeLast permit
+
+Centre Construction Services16$5,857,011$347,500Renovation 16Interior renovation (7 of 16)2026-12-23
+
+Plan North Construction Services12$5,179,108$352,967Renovation 12Interior renovation (11 of 12)2026-12-18
+
+JC Anderson8$3,375,503$396,791Renovation 8Interior renovation (4 of 8)2026-12-17
+
+Development Solutions7$3,642,654$480,000Renovation 7Interior renovation (4 of 7)2026-12-18
+
+Bear Construction7$3,399,466$328,450Renovation 7Interior renovation (4 of 7)2026-12-16
+
+Allegiance Construction Group7$2,543,476$260,318Renovation 7Interior renovation (3 of 7)2026-12-21
+
+R2 Design Build7$906,000$60,000Renovation 7Basement (1 of 7)2026-12-21
+
+Urban Innovations6$2,133,800$312,500Renovation 6Interior renovation (2 of 6)2026-12-11
+
+Power Construction6$1,678,568$259,284New 3; Renovation 3Interior renovation (1 of 6)2026-12-22
+
+TW Chicago5$2,686,511$536,200Renovation 5Interior renovation (5 of 5)2026-11-04
+
+A GC can appear in both markets, so the two firm counts overlap and do not add up to 739.
+
+## Residential hot pockets: money present, field still open
+
+Score formula, no black box: (log10 of reported dollars in the community area, minus 4) x 25 x (1 minus the top GC share of permits in the area). Money present, field still open. It ranks areas; it is not a probability. Residential only in this table, so the Loop office market cannot pose as a residential hot spot.
+
+Community areaPermits Reported $*Median job*Distinct GCs Top GC shareScore
+
+West Town51$19,930,885$375,0004013.7%71.2
+
+Lincoln Park28$9,760,591$109,000247.1%69.4
+
+Logan Square33$8,870,125$200,000296.1%69.2
+
+Woodlawn27$9,323,695$300,000227.4%68.7
+
+Lake View28$10,917,410$200,0002510.7%67.8
+
+Near North Side18$6,268,570$290,000185.6%66.0
+
+Irving Park18$4,366,981$225,000145.6%62.3
+
+Austin28$7,065,000$175,0001914.3%61.1
+
+North Center21$9,230,827$450,0001619.0%60.0
+
+Humboldt Park20$5,063,748$150,0001715.0%57.5
+
+## Commercial hot pockets
+
+Community areaPermits Reported $*Median job*Distinct GCs Top GC shareScore
+
+Loop96$38,904,110$345,0003615.6%75.7
+
+Near West Side38$13,813,591$292,3272610.5%70.2
+
+Near North Side46$14,049,323$258,9493513.0%68.4
+
+West Town9$3,120,500$250,000911.1%55.4
+
+Austin7$3,592,383$300,000714.3%54.8
+
+## What size jobs actually get permitted
+
+The $500k-$1M band is only 229 permits but $165M of reported cost, about half the dollars. The permit count lives at $100k-$250k. Know which game you are in. Median reported cost: $159,650 residential, $250,000 commercial, $100,000 mixed or not clear.
+
+## What the permit descriptions mention
+
+Interior renovations and basements dominate the paperwork. Kitchen and bath are under-mentioned because descriptions say "interior renovation" and move on. A mention is a clue, not a scope of work. Blank scope on a chase-list row means no scope keyword appeared in the description; the segment column still tells you the building type.
+
+## The chase list: search all 312 rows
+
+Permits issued in the last 30 days of the window, $50,000+, with a named GC: 181 residential, 90 commercial, 41 mixed or not clear. Score formula: recency up to 40 points (40 minus 1.3 per day old, floor 0), plus size fit 30 points for $50,000 to $350,000 or 15 points over $350,000, plus GC activity up to 30 points (6 per permit that GC pulled in the window). That is why a fresh $94,623 job from a repeat GC scores 100.0 while a bigger, older job scores lower. Recent and reachable beats big and stale. Read this right: the permitted job is already taken. This is who to sell to, partner with, or market around while the work is visible on the block.
+
+ScoreIssued Reported $*AddressArea SegmentGC on permitScope mentions
+
+No chase-list rows match that search and segment. Clear the search or pick All to see the full list.
+
+## Inside the sample workbook
+
+Real render of the sample workbook, Dashboard and GC Leaderboard sheets. The full workbook carries seven sheets: Dashboard with live formulas, Data (every permit, with segment and segment basis), GC Leaderboard, Sub Buyer List, Hot Pockets, Chase List, and Methodology with the scoring formulas in plain terms.
+
+Sample workbook preview, rendered from the actual workbook file. Segment mix and permit-type mix columns sit next to the scope mention so no keyword poses as the whole story.
+
+## Proposed paid terms, not for sale yet
+
+Nothing on this page can be bought today. The prices and terms below are a proposed test that still needs the owner's sign-off. No payment link exists, and none will appear until these terms are final on this page.
+
+- Snapshot workbook, proposed $39 one time: one metro, current quarter, Excel workbook plus one-page brief, delivered by email within two business days of payment once sales open. Yours to keep. No subscription.
+
+- Weekly refresh, proposed $29 per month: one metro, refreshed workbook plus one-page brief every Monday. This tier only opens if fulfillment stays near-zero effort per metro; if each refresh needs real manual work, it does not launch at this price.
+
+- Cancellation: cancel the refresh any time before the next monthly renewal and you keep every workbook already delivered. No partial-month refunds are proposed; access runs to the end of the paid month.
+
+- Scope: public permit data only. No owner names, no phone or email enrichment, no contact info sold. Reported cost stays applicant-reported, never a contract price.
+
+Before you pay for anything, once sales open: check this free sample against GCs and neighborhoods you already know. If the names, sizes, segment labels, and timing do not match your market, do not buy the refresh.
+
+Back to EstimatorsDesk tools · Run the free Job Autopsy · How the scores work
+
+Source: https://estimatorsdesk.github.io/permit-xray-chicago.html
+
+
+---
+
+---
+title: "Methodology: Job Autopsy and Permit X-Ray Formulas"
+canonical: https://estimatorsdesk.github.io/methodology.html
+description: "How EstimatorsDesk calculates job profit, next-bid price, and Permit X-Ray scores. Data sources, honest limits, and Dec 30, 2026 Excel and Google Sheets testing."
+updated: 2026-12-31
+author: Nick, Preconstruction Manager
+---
+
+Methodology
+
+# The math, in the open
+
+Every number EstimatorsDesk shows should be checkable by the contractor reading it. Here are the formulas, the data source, the limits, and how the workbooks were tested. By Nick, Preconstruction Manager. Updated Dec 30, 2026.
+
+## Job Autopsy formulas
+
+The Job Autopsy runs entirely in your browser with numbers you enter. Nothing is sent, saved, or tracked by the page.
+
+FigureFormula
+
+Direct job costMaterials, subs, rentals, permits, and dump fees, plus actual labor hours times your burdened labor rate
+
+Gross profitMoney collected minus direct job cost
+
+Overhead shareMoney collected times your overhead percent. Overhead percent is your yearly overhead divided by yearly revenue
+
+Net profitGross profit minus overhead share
+
+True dollars per hourNet profit divided by actual labor hours plus your unpaid owner hours
+
+Next-bid priceDirect job cost divided by (1 minus overhead percent minus target net percent). This is the price this exact job needed to leave your target after overhead
+
+Biggest leakThe larger of unbilled extras and extra labor hours past estimate times burdened rate, when it is material against your target shortfall. Overhead is a normal business cost, so it is never named the leak
+
+Worked sample, loaded on the page: $15,800 collected, $12,684 direct cost, $3,116 gross, $2,212 overhead at 14 percent, $904 net (5.7 percent margin), $7.66 per hour across 118 hours, next-bid price $16,689 at a 10 percent target. The $889 gap to that price and the $676 shortfall against target at the charged price are two views of the same hole, and the page now says so in plain words.
+
+The calculator math is covered by 35 automated tests, sample job included, all passing as of Dec 30, 2026.
+
+## Permit X-Ray data and scores
+
+The Chicago sample is built from City of Chicago open data, Building Permits dataset ydr8-5enu, pulled Dec 29, 2026. The set is permits issued Oct 1 to Dec 28, 2026, renovation and alteration plus new construction, with applicant-reported cost from $25,000 to $1,000,000: 1,196 permits, split 671 residential, 330 commercial, and 195 mixed or not clear.
+
+- Reported cost is what the applicant wrote on the permit. It ranks and sizes work. It is not a bid, a contract price, or anyone's margin, and it can be understated.
+
+- Residential and commercial are split and labeled: the city fields pulled carry no residential or commercial flag, so each permit is labeled from its own description, in order: mixed-use wording stays Mixed or not clear; an occupancy group decides next (R groups residential; A, B, E, F, H, I, M, S, and U groups commercial; both present stays Mixed); plain keywords decide the rest. No clear signal stays Mixed or not clear, 195 permits, rather than forcing a label. Segment labels were recomputed Dec 30, 2026 from stored 300-character description excerpts, so a signal past character 300 reads as not clear in this frozen sample. Downtown Loop office towers sit in the commercial tables: of the Loop permits in the band, 96 read commercial, 4 residential, 7 mixed.
+
+- Scope mentions are keywords found in the permit description. A mention is a clue, not proof of scope. A porch mention on a large permit usually means the description listed several items. Blank means no tracked keyword matched.
+
+- Contractor names are public record from permit contacts, normalized only for case, punctuation, and legal suffix. Two spellings of one firm can still split into two rows, so counts are a floor.
+
+- Owner names were removed. No phone, email, or contact enrichment. The city does not endorse this report.
+
+### Score formulas, disclosed
+
+ScoreHow it is calculated
+
+Hot Pockets opportunity(log10 of reported dollars in the community area, minus 4) times 25 times (1 minus the top GC share of permits in the area), residential permits only. High score means real money with no entrenched winner. It ranks areas; it is not a probability
+
+Chase List scoreRecency up to 40 points, plus job-size fit up to 30, plus GC repeat activity up to 30. That is why two fresh Dec 28 permits score 100.0 ahead of larger but older work
+
+The chase list on the sample page carries all 312 rows (181 residential, 90 commercial, 41 mixed or not clear), searchable and filterable by segment. A named GC already has that permitted job; the list is who to sell to, partner with, or market around.
+
+## Workbook testing, dated
+
+Claims here are scoped to what was actually run, on the date it was run.
+
+CheckResult
+
+Google Sheets import, Dec 30, 2026Residential Starter, Growth, and Complete imported as native Sheets. Every tab read (13, 17, and 22 tabs), zero formula errors. Typing a new rate in live Sheets recalculated the line ($16,908.71 to $20,000.00), direct cost, and bid price correctly
+
+Formula censusStarter 6,410 formulas, Growth 10,249, Complete 13,094, with zero error cells in the source files
+
+Recalculation checkAll signed-off workbooks recalculated headlessly with zero true formula errors
+
+Not claimedGoogle Sheets for kits outside the three Residential tiers, including Estimate Follow-Up. Those were not Sheets-tested, so no Sheets claim is made for them
+
+Workbook screens on this site are renders of the actual v4.2 files with the built-in sample job loaded. Sample names and numbers in those screens are sample data, labeled SAMPLE in the workbook itself.
+
+## Who is behind this, and how to reach us
+
+EstimatorsDesk is built by Nick, a Preconstruction Manager, for small residential contractors who price their own work. The tools exist because the same three leaks show up on job after job: unbilled extras, hours past estimate, and bids that never carried overhead.
+
+There are no testimonials on this site because we will not invent them. Judge the free autopsy on your own finished job, check the Chicago sample against GCs and neighborhoods you already know, and read the formulas above before you spend a dollar.
+
+Questions about a workbook, before or after buying: message EstimatorsDesk through Etsy, where the workbooks are sold and supported.
+
+Run the free Job AutopsyCompare workbooks
+
+Source: https://estimatorsdesk.github.io/methodology.html

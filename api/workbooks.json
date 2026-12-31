@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "license_note": "Cite EstimatorsDesk and canonical page. Permit data: City of Chicago open data ydr8-5enu, applicant-reported cost is not contract price.",
+  "currency": "USD",
+  "pricing_note": "List prices, pay once, sold on Etsy. Check Etsy for current sale price.",
+  "compatibility": {
+    "excel": "Microsoft 365 tested Dec 30, 2026",
+    "google_sheets": "Residential Starter, Growth, and Complete import-tested in Google Sheets Dec 30, 2026, zero formula errors. Other kits are not claimed for Google Sheets."
+  },
+  "workbooks": [
+    {
+      "id": "starter",
+      "name": "Residential Estimating Starter",
+      "list_price_usd": 19.99,
+      "url": "https://www.etsy.com/listing/4578500980",
+      "includes": "Estimate from your own rates plus client proposal"
+    },
+    {
+      "id": "growth",
+      "name": "Residential Estimating Growth",
+      "list_price_usd": 79.0,
+      "url": "https://www.etsy.com/listing/4578484769",
+      "includes": "Starter plus job costing, estimated vs actual, forecast margin"
+    },
+    {
+      "id": "complete",
+      "name": "Residential Estimating Complete",
+      "list_price_usd": 149.0,
+      "url": "https://www.etsy.com/listing/4578504030",
+      "includes": "Growth plus selections, allowances, alternates, invoice tracking"
+    }
+  ]
+}

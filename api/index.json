@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "license_note": "Cite EstimatorsDesk and canonical page. Permit data: City of Chicago open data ydr8-5enu, applicant-reported cost is not contract price.",
+  "name": "EstimatorsDesk API",
+  "description": "Read-only static JSON for agents and developers. No key, no tracking of calculator inputs.",
+  "canonical": "https://estimatorsdesk.github.io/",
+  "endpoints": {
+    "index": "https://estimatorsdesk.github.io/api/index.json",
+    "tools": "https://estimatorsdesk.github.io/api/tools.json",
+    "workbooks": "https://estimatorsdesk.github.io/api/workbooks.json",
+    "permit_xray_chicago": "https://estimatorsdesk.github.io/api/permit-xray-chicago.json",
+    "openapi": "https://estimatorsdesk.github.io/api/openapi.json",
+    "llms": "https://estimatorsdesk.github.io/llms.txt",
+    "llms_full": "https://estimatorsdesk.github.io/llms-full.txt"
+  },
+  "pages": [
+    {
+      "title": "Contractor Estimating Tools and Workbooks | EstimatorsDesk",
+      "url": "https://estimatorsdesk.github.io/",
+      "markdown": "https://estimatorsdesk.github.io/index.md",
+      "description": "Free job profit autopsy, Chicago permit report, and pay-once estimating workbooks for small residential contractors. Starter, Growth, and Complete tested in Google Sheets Dec 30, 2026.",
+      "language": "en",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Contractor Job Profit Calculator: Job Autopsy",
+      "url": "https://estimatorsdesk.github.io/job-autopsy.html",
+      "markdown": "https://estimatorsdesk.github.io/job-autopsy.md",
+      "description": "Free contractor job profit calculator. Enter what you collected and what the job really cost. See net profit, true dollars per hour, biggest leak, and next-bid price.",
+      "language": "en",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Calculadora de Ganancia Real por Trabajo | EstimatorsDesk",
+      "url": "https://estimatorsdesk.github.io/es/autopsia-de-trabajo.html",
+      "markdown": "https://estimatorsdesk.github.io/es/autopsia-de-trabajo.md",
+      "description": "Calculadora gratis para contratistas: ganancia neta, dólares reales por hora, la fuga más grande y el precio de la próxima cotización. Nada de lo que escriba sale de su navegador.",
+      "language": "es",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Contractor Estimating Workbooks: Starter, Growth, Complete",
+      "url": "https://estimatorsdesk.github.io/workbooks.html",
+      "markdown": "https://estimatorsdesk.github.io/workbooks.md",
+      "description": "Pay-once estimating and job costing workbooks for small residential contractors. Real screens, list prices. Starter, Growth, and Complete tested in Google Sheets Dec 30, 2026.",
+      "language": "en",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Chicago Building Permit Report Q4 2026 | Permit X-Ray",
+      "url": "https://estimatorsdesk.github.io/permit-xray-chicago.html",
+      "markdown": "https://estimatorsdesk.github.io/permit-xray-chicago.md",
+      "description": "Free sample: 1,196 Chicago permits Oct to Dec 2026, 739 GCs, hot neighborhoods, 69-day median processing, and the repeat-GC buyer list for subs. Scores disclosed.",
+      "language": "en",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Methodology: Job Autopsy and Permit X-Ray Formulas",
+      "url": "https://estimatorsdesk.github.io/methodology.html",
+      "markdown": "https://estimatorsdesk.github.io/methodology.md",
+      "description": "How EstimatorsDesk calculates job profit, next-bid price, and Permit X-Ray scores. Data sources, honest limits, and Dec 30, 2026 Excel and Google Sheets testing.",
+      "language": "en",
+      "updated": "2026-12-31"
+    }
+  ]
+}

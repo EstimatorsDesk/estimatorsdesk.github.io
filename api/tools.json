@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "license_note": "Cite EstimatorsDesk and canonical page. Permit data: City of Chicago open data ydr8-5enu, applicant-reported cost is not contract price.",
+  "tools": [
+    {
+      "id": "job-autopsy",
+      "name": "Contractor Job Autopsy",
+      "type": "free calculator",
+      "url": "https://estimatorsdesk.github.io/job-autopsy.html",
+      "markdown": "https://estimatorsdesk.github.io/job-autopsy.md",
+      "language": "en",
+      "runs": "browser only, inputs not sent or saved",
+      "outputs": [
+        "net profit",
+        "net margin",
+        "true dollars per hour including unpaid owner hours",
+        "biggest leak",
+        "next-bid price"
+      ],
+      "sample": {
+        "collected_usd": 15800,
+        "net_profit_usd": 904,
+        "net_margin_percent": 5.7,
+        "true_dollars_per_hour": 7.66,
+        "next_bid_price_usd": 16689,
+        "assumptions": "14% overhead, 10% target"
+      }
+    },
+    {
+      "id": "autopsia-de-trabajo",
+      "name": "Autopsia de trabajo",
+      "type": "free calculator",
+      "url": "https://estimatorsdesk.github.io/es/autopsia-de-trabajo.html",
+      "markdown": "https://estimatorsdesk.github.io/es/autopsia-de-trabajo.md",
+      "language": "es",
+      "runs": "browser only, inputs not sent or saved"
+    },
+    {
+      "id": "permit-xray-chicago",
+      "name": "Permit X-Ray Chicago Q4 2026 sample",
+      "type": "free sample report",
+      "url": "https://estimatorsdesk.github.io/permit-xray-chicago.html",
+      "markdown": "https://estimatorsdesk.github.io/permit-xray-chicago.md",
+      "data": "https://estimatorsdesk.github.io/api/permit-xray-chicago.json",
+      "coverage": {
+        "permits": 1196,
+        "residential": 671,
+        "commercial": 330,
+        "mixed_or_unclear": 195,
+        "issued_from": "2026-10-01",
+        "issued_to": "2026-12-28",
+        "reported_cost_band_usd": [
+          25000,
+          1000000
+        ]
+      }
+    }
+  ]
+}

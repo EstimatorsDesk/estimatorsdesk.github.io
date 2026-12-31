@@ -1,0 +1,87 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "EstimatorsDesk API",
+    "version": "1.0.0",
+    "description": "Read-only static JSON. Cite canonical pages. No Permit paid checkout."
+  },
+  "servers": [
+    {
+      "url": "https://estimatorsdesk.github.io"
+    }
+  ],
+  "paths": {
+    "/api/index.json": {
+      "get": {
+        "summary": "Get index.json",
+        "operationId": "get_index",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tools.json": {
+      "get": {
+        "summary": "Get tools.json",
+        "operationId": "get_tools",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/workbooks.json": {
+      "get": {
+        "summary": "Get workbooks.json",
+        "operationId": "get_workbooks",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/permit-xray-chicago.json": {
+      "get": {
+        "summary": "Get permit-xray-chicago.json",
+        "operationId": "get_permit_xray_chicago",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -19,3 +19,12 @@ Free contractor estimating tools and pay-once workbooks for small residential co
 ## Key sample figures
 - Job Autopsy sample bathroom job: $15,800 collected, $904 net profit, 5.7% net margin, $7.66 per hour including unpaid owner hours, $16,689 next-bid price at 14% overhead and 10% target.
 - Permit X-Ray Chicago Q4 2026: 671 residential / 330 commercial / 195 mixed permits; top 10 residential GCs hold 13.6% of residential permits; buyer list 36 residential and 26 commercial GCs with 3+ permits in segment, median reported cost $180,000, median permit processing 69 days. Reported cost is applicant-reported, not contract price.
+
+## API
+- Index: https://estimatorsdesk.github.io/api/index.json
+- Tools and sample figures: https://estimatorsdesk.github.io/api/tools.json
+- Workbooks, list prices, scoped compatibility: https://estimatorsdesk.github.io/api/workbooks.json
+- Permit X-Ray Chicago chase list, 312 rows: https://estimatorsdesk.github.io/api/permit-xray-chicago.json
+- OpenAPI: https://estimatorsdesk.github.io/api/openapi.json
+- Full text: https://estimatorsdesk.github.io/llms-full.txt
+- Markdown twins: append .md in place of .html, homepage is https://estimatorsdesk.github.io/index.md

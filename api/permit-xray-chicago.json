@@ -1,0 +1,3144 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-31",
+  "license_note": "Cite EstimatorsDesk and canonical page. Permit data: City of Chicago open data ydr8-5enu, applicant-reported cost is not contract price.",
+  "name": "Permit X-Ray Chicago chase list",
+  "source": "City of Chicago open data, Building Permits dataset ydr8-5enu",
+  "canonical": "https://estimatorsdesk.github.io/permit-xray-chicago.html",
+  "methodology": "https://estimatorsdesk.github.io/methodology.html#permit",
+  "summary": {
+    "permits": 1196,
+    "residential": 671,
+    "commercial": 330,
+    "mixed_or_unclear": 195,
+    "issued_from": "2026-10-01",
+    "issued_to": "2026-12-28",
+    "reported_cost_band_usd": [
+      25000,
+      1000000
+    ]
+  },
+  "chase_list_rows": 312,
+  "chase_list": [
+    {
+      "score": 100.0,
+      "issued": "2026-12-28",
+      "cost": 94623,
+      "address": "2200 W Monroe St",
+      "area": "Near West Side",
+      "segment": "Residential",
+      "gc": "606 Design AND Construction",
+      "scope": "Basement; Interior renovation; Multi-unit"
+    },
+    {
+      "score": 100.0,
+      "issued": "2026-12-28",
+      "cost": 125959,
+      "address": "5708 S Lowe Ave",
+      "area": "Englewood",
+      "segment": "Residential",
+      "gc": "606 Design AND Construction",
+      "scope": "Basement; Interior renovation; Multi-unit; Violation repair"
+    },
+    {
+      "score": 90.9,
+      "issued": "2026-12-21",
+      "cost": 235494,
+      "address": "454 N Columbus Dr",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Allegiance Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 90.9,
+      "issued": "2026-12-21",
+      "cost": 190000,
+      "address": "100 S Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Paul Borg Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 87.0,
+      "issued": "2026-12-18",
+      "cost": 266739,
+      "address": "1414 S Wabash Ave",
+      "area": "Near South Side",
+      "segment": "Commercial",
+      "gc": "Opal Energy Group",
+      "scope": "Roof"
+    },
+    {
+      "score": 87.0,
+      "issued": "2026-12-18",
+      "cost": 284978,
+      "address": "180 N La Salle St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Plan North Construction Services",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 85.7,
+      "issued": "2026-12-17",
+      "cost": 201040,
+      "address": "1045 W Fulton Market",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Clune Construction L P",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 84.4,
+      "issued": "2026-12-16",
+      "cost": 113000,
+      "address": "200 W Madison St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Development Solutions",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 81.8,
+      "issued": "2026-12-14",
+      "cost": 147000,
+      "address": "167 N Green St",
+      "area": "Near West Side",
+      "segment": "Mixed / not clear",
+      "gc": "Redmond Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 81.5,
+      "issued": "2026-12-23",
+      "cost": 250000,
+      "address": "5428 W Quincy St",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Eelie Construction",
+      "scope": "Basement; Interior renovation; Multi-unit"
+    },
+    {
+      "score": 81.0,
+      "issued": "2026-12-18",
+      "cost": 277210,
+      "address": "10 S Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "41 North Contractors",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 80.2,
+      "issued": "2026-12-22",
+      "cost": 80000,
+      "address": "7845 S Union Ave",
+      "area": "Auburn Gresham",
+      "segment": "Residential",
+      "gc": "ONE Horizon Construction",
+      "scope": "Interior renovation; Single-family mention"
+    },
+    {
+      "score": 78.9,
+      "issued": "2026-12-21",
+      "cost": 100000,
+      "address": "12019 S Normal Ave",
+      "area": "West Pullman",
+      "segment": "Residential",
+      "gc": "USA Roofing Supply",
+      "scope": "Basement; Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 78.5,
+      "issued": "2026-12-23",
+      "cost": 972000,
+      "address": "71 S Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Clune Construction L P",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 78.5,
+      "issued": "2026-12-23",
+      "cost": 446050,
+      "address": "70 W Madison St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Centre Construction Services",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 77.9,
+      "issued": "2026-12-11",
+      "cost": 70000,
+      "address": "221 W 112Th Pl",
+      "area": "Roseland",
+      "segment": "Residential",
+      "gc": "Next Generation Builders",
+      "scope": "Basement; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 77.9,
+      "issued": "2026-12-11",
+      "cost": 150000,
+      "address": "1123 N Central Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Chicago Restoration Group",
+      "scope": "Basement; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 77.9,
+      "issued": "2026-12-11",
+      "cost": 50000,
+      "address": "2248 S Michigan Ave",
+      "area": "Near South Side",
+      "segment": "Commercial",
+      "gc": "Urban Innovations",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 77.9,
+      "issued": "2026-12-11",
+      "cost": 93000,
+      "address": "5805 W Foster Ave",
+      "area": "Jefferson Park",
+      "segment": "Residential",
+      "gc": "Airoom",
+      "scope": "Kitchen; Basement; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 77.2,
+      "issued": "2026-12-22",
+      "cost": 375000,
+      "address": "5156 W Winnemac Ave",
+      "area": "Jefferson Park",
+      "segment": "Residential",
+      "gc": "MK Construction Builders",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 77.2,
+      "issued": "2026-12-22",
+      "cost": 375000,
+      "address": "4251 N Whipple St",
+      "area": "Irving Park",
+      "segment": "Residential",
+      "gc": "MK Construction Builders",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 77.1,
+      "issued": "2026-12-15",
+      "cost": 150000,
+      "address": "5925 S Bishop St",
+      "area": "West Englewood",
+      "segment": "Residential",
+      "gc": "Mcm3 Construction AND Management",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 76.8,
+      "issued": "2026-12-24",
+      "cost": 150000,
+      "address": "7311 S Peoria St",
+      "area": "Englewood",
+      "segment": "Residential",
+      "gc": "Dynasty Holdings",
+      "scope": "Interior renovation; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 76.8,
+      "issued": "2026-12-24",
+      "cost": 300000,
+      "address": "1415 W Summerdale Ave",
+      "area": "Edgewater",
+      "segment": "Mixed / not clear",
+      "gc": "Classic General Contractors",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 76.8,
+      "issued": "2026-12-24",
+      "cost": 150000,
+      "address": "3434 N Octavia Ave",
+      "area": "Dunning",
+      "segment": "Residential",
+      "gc": "TMC Builders",
+      "scope": "Basement; Addition; Interior renovation; Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 76.6,
+      "issued": "2026-12-10",
+      "cost": 120000,
+      "address": "4724 W Gladys Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Chicago Restoration Group",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 76.6,
+      "issued": "2026-12-10",
+      "cost": 140000,
+      "address": "100 S Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Paul Borg Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 76.6,
+      "issued": "2026-12-10",
+      "cost": 90000,
+      "address": "4309 W Gladys Ave",
+      "area": "West Garfield Park",
+      "segment": "Residential",
+      "gc": "Next Generation Builders",
+      "scope": "Basement; Interior renovation; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 76.6,
+      "issued": "2026-12-10",
+      "cost": 80000,
+      "address": "235 W 104Th St",
+      "area": "Roseland",
+      "segment": "Residential",
+      "gc": "Next Generation Builders",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 76.0,
+      "issued": "2026-12-28",
+      "cost": 100000,
+      "address": "2153 W Summerdale Ave",
+      "area": "Lincoln Square",
+      "segment": "Residential",
+      "gc": "DWD Renovation",
+      "scope": "Addition; Interior renovation"
+    },
+    {
+      "score": 75.9,
+      "issued": "2026-12-21",
+      "cost": 431000,
+      "address": "550 W Randolph St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "R2 Design Build",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 75.5,
+      "issued": "2026-12-23",
+      "cost": 185000,
+      "address": "180 N Stetson Ave",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Interior Alterations",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 75.3,
+      "issued": "2026-12-09",
+      "cost": 50000,
+      "address": "303 W Erie St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "R2 Design Build",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 75.3,
+      "issued": "2026-12-09",
+      "cost": 60000,
+      "address": "600 W Fulton St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "R2 Design Build",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 74.0,
+      "issued": "2026-12-08",
+      "cost": 150000,
+      "address": "4434 W Deming Pl",
+      "area": "Hermosa",
+      "segment": "Residential",
+      "gc": "Chicago Restoration Group",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 73.8,
+      "issued": "2026-12-24",
+      "cost": 500000,
+      "address": "1801 W Adams St",
+      "area": "Near West Side",
+      "segment": "Residential",
+      "gc": "Trellis Group",
+      "scope": "Basement; Porch / deck"
+    },
+    {
+      "score": 72.0,
+      "issued": "2026-12-18",
+      "cost": 550000,
+      "address": "1150 N North Branch St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "F H Paschen S N Nielsen Associates",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 72.0,
+      "issued": "2026-12-18",
+      "cost": 960000,
+      "address": "222 S Riverside Plz",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Development Solutions",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 71.9,
+      "issued": "2026-12-11",
+      "cost": 50000,
+      "address": "6066 N Forest Glen Ave",
+      "area": "Forest Glen",
+      "segment": "Residential",
+      "gc": "A Windy City Garage",
+      "scope": "Basement; Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 71.9,
+      "issued": "2026-12-11",
+      "cost": 50000,
+      "address": "2854 N Sawyer Ave",
+      "area": "Avondale",
+      "segment": "Commercial",
+      "gc": "A Windy City Garage",
+      "scope": "Basement; Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 70.8,
+      "issued": "2026-12-24",
+      "cost": 300000,
+      "address": "6721 S Cregier Ave",
+      "area": "South Shore",
+      "segment": "Residential",
+      "gc": "Best ART Construction",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 70.8,
+      "issued": "2026-12-24",
+      "cost": 51382,
+      "address": "4350 W Monroe St",
+      "area": "West Garfield Park",
+      "segment": "Residential",
+      "gc": "Noble Home Solutions",
+      "scope": "Basement; Interior renovation; Multi-unit; Violation repair"
+    },
+    {
+      "score": 70.8,
+      "issued": "2026-12-24",
+      "cost": 100000,
+      "address": "3828 N Kenneth Ave",
+      "area": "Irving Park",
+      "segment": "Residential",
+      "gc": "Wolff Contracting AND Development",
+      "scope": "Addition; Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 70.8,
+      "issued": "2026-12-24",
+      "cost": 134187,
+      "address": "9640 S Vanderpoel Ave",
+      "area": "Beverly",
+      "segment": "Residential",
+      "gc": "Parkside Reconstruction Services",
+      "scope": "Addition; Single-family mention; Roof"
+    },
+    {
+      "score": 70.8,
+      "issued": "2026-12-24",
+      "cost": 288420,
+      "address": "6449 S Rhodes Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Greenline Homes",
+      "scope": "Basement; Garage / coach house"
+    },
+    {
+      "score": 70.7,
+      "issued": "2026-12-17",
+      "cost": 375000,
+      "address": "5641 W Ainslie St",
+      "area": "Jefferson Park",
+      "segment": "Residential",
+      "gc": "MK Construction Builders",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 70.7,
+      "issued": "2026-12-17",
+      "cost": 375000,
+      "address": "5643 W Ainslie St",
+      "area": "Jefferson Park",
+      "segment": "Residential",
+      "gc": "MK Construction Builders",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 70.7,
+      "issued": "2026-12-17",
+      "cost": 398583,
+      "address": "150 N Riverside Plz",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "JC Anderson",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 69.8,
+      "issued": "2026-12-14",
+      "cost": 95000,
+      "address": "4333 S Champlain Ave",
+      "area": "Grand Boulevard",
+      "segment": "Mixed / not clear",
+      "gc": "Allbright Construction",
+      "scope": "Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 69.8,
+      "issued": "2026-12-14",
+      "cost": 350000,
+      "address": "710 N Fairbanks Ct",
+      "area": "Near North Side",
+      "segment": "Mixed / not clear",
+      "gc": "Skender Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 50000,
+      "address": "2843 N Halsted St",
+      "area": "Lake View",
+      "segment": "Commercial",
+      "gc": "Stellar Performance",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 250000,
+      "address": "10000 W Ohare St",
+      "area": "Ohare",
+      "segment": "Commercial",
+      "gc": "Rossi Contractors",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 150000,
+      "address": "4804 N Broadway",
+      "area": "Uptown",
+      "segment": "Commercial",
+      "gc": "EJC Partners",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 75000,
+      "address": "550 N Kingsbury St",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "Mcvan Development",
+      "scope": "Addition; Roof"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 100000,
+      "address": "5225 S Paulina St",
+      "area": "New City",
+      "segment": "Residential",
+      "gc": "Harvest Construction",
+      "scope": "Multi-unit; Porch / deck"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 150000,
+      "address": "5352 W Barry Ave",
+      "area": "Belmont Cragin",
+      "segment": "Residential",
+      "gc": "Aucapina Construction",
+      "scope": "Addition; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 50000,
+      "address": "4240 N Greenview Ave",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Ulrich Associates Construction",
+      "scope": "Porch / deck"
+    },
+    {
+      "score": 69.5,
+      "issued": "2026-12-23",
+      "cost": 200000,
+      "address": "1413 W Belle Plaine Ave",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Life Cycle Analysts",
+      "scope": "Basement; Single-family mention"
+    },
+    {
+      "score": 69.4,
+      "issued": "2026-12-16",
+      "cost": 932000,
+      "address": "50 W Washington St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Bear Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 68.2,
+      "issued": "2026-12-22",
+      "cost": 250000,
+      "address": "3932 W Armitage Ave",
+      "area": "Hermosa",
+      "segment": "Commercial",
+      "gc": "RMN Sons Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 68.2,
+      "issued": "2026-12-22",
+      "cost": 75000,
+      "address": "9516 S Bishop St",
+      "area": "Washington Heights",
+      "segment": "Residential",
+      "gc": "MC Renovation General Contractor",
+      "scope": "Basement; Addition; Single-family mention"
+    },
+    {
+      "score": 68.2,
+      "issued": "2026-12-22",
+      "cost": 100000,
+      "address": "1420 N Washtenaw Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "LM Build",
+      "scope": "Addition; Porch / deck; Roof"
+    },
+    {
+      "score": 68.2,
+      "issued": "2026-12-22",
+      "cost": 168000,
+      "address": "2302 W Addison St",
+      "area": "North Center",
+      "segment": "Residential",
+      "gc": "USA Siding Construction",
+      "scope": "Interior renovation; Single-family mention; Masonry / tuckpoint"
+    },
+    {
+      "score": 68.2,
+      "issued": "2026-12-22",
+      "cost": 80420,
+      "address": "3934 W 24Th St",
+      "area": "South Lawndale",
+      "segment": "Commercial",
+      "gc": "Installationz",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 68.1,
+      "issued": "2026-12-15",
+      "cost": 645000,
+      "address": "353 N Clark St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "JC Anderson",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 67.7,
+      "issued": "2026-12-17",
+      "cost": 85000,
+      "address": "10757 S Champlain Ave",
+      "area": "Pullman",
+      "segment": "Residential",
+      "gc": "Robinson Construction",
+      "scope": "Basement; Single-family mention"
+    },
+    {
+      "score": 67.7,
+      "issued": "2026-12-17",
+      "cost": 175000,
+      "address": "6129 S Greenwood Ave",
+      "area": "Woodlawn",
+      "segment": "Mixed / not clear",
+      "gc": "ELM Group",
+      "scope": "Interior renovation; Porch / deck; Masonry / tuckpoint"
+    },
+    {
+      "score": 67.7,
+      "issued": "2026-12-17",
+      "cost": 200000,
+      "address": "2001 N Clark St",
+      "area": "Lincoln Park",
+      "segment": "Mixed / not clear",
+      "gc": "Demarsh Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 67.7,
+      "issued": "2026-12-17",
+      "cost": 320000,
+      "address": "4614 S Vincennes Ave",
+      "area": "Grand Boulevard",
+      "segment": "Residential",
+      "gc": "Classic General Contractors",
+      "scope": "Basement; Multi-unit; Masonry / tuckpoint"
+    },
+    {
+      "score": 67.7,
+      "issued": "2026-12-17",
+      "cost": 76500,
+      "address": "549 W Randolph St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Arco Murray National Holdings",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 66.9,
+      "issued": "2026-12-21",
+      "cost": 120000,
+      "address": "9112 S Ashland Ave",
+      "area": "Washington Heights",
+      "segment": "Commercial",
+      "gc": "Bray Enterprises",
+      "scope": "Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 66.9,
+      "issued": "2026-12-21",
+      "cost": 160000,
+      "address": "5344 S Emerald Ave",
+      "area": "New City",
+      "segment": "Residential",
+      "gc": "DVH Development",
+      "scope": "Basement; Interior renovation; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 66.9,
+      "issued": "2026-12-21",
+      "cost": 75000,
+      "address": "1711 N Sayre Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "DAQ",
+      "scope": "Basement; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 66.9,
+      "issued": "2026-12-21",
+      "cost": 250000,
+      "address": "841 W George St",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "O S G",
+      "scope": "Basement; Interior renovation; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 66.8,
+      "issued": "2026-12-14",
+      "cost": 902808,
+      "address": "333 W Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Leopardo Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 66.5,
+      "issued": "2026-12-23",
+      "cost": 750000,
+      "address": "1400 W 44Th St",
+      "area": "New City",
+      "segment": "Commercial",
+      "gc": "Allbright Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 66.4,
+      "issued": "2026-12-16",
+      "cost": 200000,
+      "address": "5617 S Justine St",
+      "area": "West Englewood",
+      "segment": "Residential",
+      "gc": "Emerald Builders",
+      "scope": "Basement; Interior renovation; Porch / deck"
+    },
+    {
+      "score": 66.4,
+      "issued": "2026-12-16",
+      "cost": 240000,
+      "address": "180 N La Salle St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Freedom Contracting Group Incorporated",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 66.2,
+      "issued": "2026-12-02",
+      "cost": 50000,
+      "address": "4810 S Drexel Blvd",
+      "area": "Kenwood",
+      "segment": "Residential",
+      "gc": "TBI Contractors",
+      "scope": "Single-family mention"
+    },
+    {
+      "score": 66.2,
+      "issued": "2026-12-02",
+      "cost": 100000,
+      "address": "560 W Cullerton St",
+      "area": "Lower West Side",
+      "segment": "Residential",
+      "gc": "MK Construction Builders",
+      "scope": "Basement; New single-family"
+    },
+    {
+      "score": 66.0,
+      "issued": "2026-12-18",
+      "cost": 500000,
+      "address": "801 S Canal St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "DW Hammer",
+      "scope": "Roof"
+    },
+    {
+      "score": 66.0,
+      "issued": "2026-12-18",
+      "cost": 991050,
+      "address": "1939 N Larrabee St",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Bachula Development",
+      "scope": "Basement; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 65.9,
+      "issued": "2026-12-11",
+      "cost": 267652,
+      "address": "250 E Superior St",
+      "area": "Near North Side",
+      "segment": "Mixed / not clear",
+      "gc": "Skender Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 65.1,
+      "issued": "2026-12-15",
+      "cost": 80000,
+      "address": "3914 W Altgeld St",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Anchor Construction AND Development",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 65.1,
+      "issued": "2026-12-15",
+      "cost": 300000,
+      "address": "1926 N Ridgeway Ave",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Restore Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 65.1,
+      "issued": "2026-12-15",
+      "cost": 50000,
+      "address": "2710 N Whipple St",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Pezzutti Construction DBA Palomino Constructi",
+      "scope": "Interior renovation; Single-family mention"
+    },
+    {
+      "score": 64.9,
+      "issued": "2026-12-01",
+      "cost": 260898,
+      "address": "362 W Chicago Ave",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Opal Energy Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 64.9,
+      "issued": "2026-12-01",
+      "cost": 230500,
+      "address": "120 S Riverside Plz",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Executive Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 63.9,
+      "issued": "2026-12-21",
+      "cost": 432630,
+      "address": "6510 S Eberhart Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Summer Consult",
+      "scope": "Porch / deck"
+    },
+    {
+      "score": 63.9,
+      "issued": "2026-12-21",
+      "cost": 464216,
+      "address": "556 N Ridgeway Ave",
+      "area": "Humboldt Park",
+      "segment": "Residential",
+      "gc": "USA Roofing Supply",
+      "scope": "Basement; Porch / deck"
+    },
+    {
+      "score": 63.9,
+      "issued": "2026-12-21",
+      "cost": 450000,
+      "address": "5208 N Paulina St",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "North Shore Housing",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 63.8,
+      "issued": "2026-12-14",
+      "cost": 50000,
+      "address": "1740 W 47Th St",
+      "area": "New City",
+      "segment": "Mixed / not clear",
+      "gc": "Pezzutti Construction DBA Palomino Constructi",
+      "scope": "Basement"
+    },
+    {
+      "score": 63.8,
+      "issued": "2026-12-14",
+      "cost": 64312,
+      "address": "6440 S Keating Ave",
+      "area": "Clearing",
+      "segment": "Residential",
+      "gc": "R1 Builders",
+      "scope": "Basement; Addition; Single-family mention"
+    },
+    {
+      "score": 63.8,
+      "issued": "2026-12-14",
+      "cost": 250000,
+      "address": "2323 W Charleston St",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Restore Pros",
+      "scope": "Interior renovation; Single-family mention; Multi-unit; Garage / coach house"
+    },
+    {
+      "score": 63.6,
+      "issued": "2026-11-30",
+      "cost": 143725,
+      "address": "454 N Columbus Dr",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Allegiance Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 63.6,
+      "issued": "2026-11-30",
+      "cost": 121595,
+      "address": "454 N Columbus Dr",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Allegiance Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 63.3,
+      "issued": "2026-12-09",
+      "cost": 180000,
+      "address": "1652 N Latrobe Ave",
+      "area": "Austin",
+      "segment": "Mixed / not clear",
+      "gc": "AG Construction Restoration",
+      "scope": "Basement; Addition; Interior renovation; Garage / coach house"
+    },
+    {
+      "score": 63.3,
+      "issued": "2026-12-09",
+      "cost": 200000,
+      "address": "2221 N Mulligan Ave",
+      "area": "Belmont Cragin",
+      "segment": "Residential",
+      "gc": "First Midwest Remodeling",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 120000,
+      "address": "1427 W Byron St",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Realty Design Group",
+      "scope": "Basement; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 105000,
+      "address": "8710 S Buffalo Ave",
+      "area": "South Chicago",
+      "segment": "Residential",
+      "gc": "Starland Real Estate Education AND Management",
+      "scope": "Multi-unit; Porch / deck; Masonry / tuckpoint"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 220000,
+      "address": "2342 S Trumbull Ave",
+      "area": "South Lawndale",
+      "segment": "Residential",
+      "gc": "ABF Properties",
+      "scope": "Interior renovation; Single-family mention; Violation repair"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 250000,
+      "address": "6243 S Parkside Ave",
+      "area": "Clearing",
+      "segment": "Residential",
+      "gc": "Asset Restoration",
+      "scope": "Basement; New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 175000,
+      "address": "3308 W Foster Ave",
+      "area": "North Park",
+      "segment": "Mixed / not clear",
+      "gc": "PRO Design Build",
+      "scope": "Interior renovation; Masonry / tuckpoint"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 61400,
+      "address": "6103 S University Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "A TO Z Construction Remodeling",
+      "scope": "Multi-unit"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 240000,
+      "address": "2001 S Michigan Ave",
+      "area": "Near South Side",
+      "segment": "Mixed / not clear",
+      "gc": "Green Tech Decoration",
+      "scope": "Addition"
+    },
+    {
+      "score": 63.0,
+      "issued": "2026-12-18",
+      "cost": 125000,
+      "address": "3456 W Berwyn Ave",
+      "area": "North Park",
+      "segment": "Residential",
+      "gc": "Heartland Construction Group",
+      "scope": "Single-family mention; Porch / deck"
+    },
+    {
+      "score": 62.9,
+      "issued": "2026-12-11",
+      "cost": 800000,
+      "address": "3724 N Bosworth Ave",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Real View DD",
+      "scope": "Basement; New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 62.9,
+      "issued": "2026-12-11",
+      "cost": 800000,
+      "address": "6126 S Vernon Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Real View DD",
+      "scope": "Porch / deck"
+    },
+    {
+      "score": 62.0,
+      "issued": "2026-12-08",
+      "cost": 200000,
+      "address": "3825 W Lake St",
+      "area": "West Garfield Park",
+      "segment": "Commercial",
+      "gc": "Vero Design Build",
+      "scope": "Interior renovation; Masonry / tuckpoint"
+    },
+    {
+      "score": 61.7,
+      "issued": "2026-12-17",
+      "cost": 150000,
+      "address": "1715 N Harding Ave",
+      "area": "Humboldt Park",
+      "segment": "Residential",
+      "gc": "Dreams Remodelling",
+      "scope": "Basement; Interior renovation; Porch / deck"
+    },
+    {
+      "score": 61.7,
+      "issued": "2026-12-17",
+      "cost": 150000,
+      "address": "9044 S Throop St",
+      "area": "Washington Heights",
+      "segment": "Residential",
+      "gc": "D A S Capital Holdings",
+      "scope": "Basement; Addition; Masonry / tuckpoint"
+    },
+    {
+      "score": 61.7,
+      "issued": "2026-12-17",
+      "cost": 80000,
+      "address": "1501 N Cleveland Ave",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "A D Quality Construction",
+      "scope": "Interior renovation; Multi-unit"
+    },
+    {
+      "score": 61.6,
+      "issued": "2026-12-10",
+      "cost": 450000,
+      "address": "320 S Canal St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Redmond Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 61.6,
+      "issued": "2026-12-10",
+      "cost": 554880,
+      "address": "401 N Michigan Ave",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Executive Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 61.6,
+      "issued": "2026-12-10",
+      "cost": 980000,
+      "address": "120 N La Salle St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Development Solutions",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 61.0,
+      "issued": "2026-12-28",
+      "cost": 750000,
+      "address": "4931 N Hamilton Ave",
+      "area": "Lincoln Square",
+      "segment": "Residential",
+      "gc": "Moller Builders",
+      "scope": "Kitchen; Basement; Addition; Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 60.8,
+      "issued": "2026-12-14",
+      "cost": 550000,
+      "address": "4442 S Calumet Ave",
+      "area": "Grand Boulevard",
+      "segment": "Residential",
+      "gc": "Fargo Group",
+      "scope": "Porch / deck"
+    },
+    {
+      "score": 60.7,
+      "issued": "2026-12-07",
+      "cost": 75000,
+      "address": "1840 N Clybourn Ave",
+      "area": "Lincoln Park",
+      "segment": "Commercial",
+      "gc": "Macon Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 60.7,
+      "issued": "2026-12-07",
+      "cost": 300000,
+      "address": "806 N Clark St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Vero Design Build",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 60.4,
+      "issued": "2026-12-16",
+      "cost": 130000,
+      "address": "1746 N Richmond St",
+      "area": "West Town",
+      "segment": "Commercial",
+      "gc": "Oakwood Construction Services",
+      "scope": "Interior renovation; Garage / coach house"
+    },
+    {
+      "score": 60.4,
+      "issued": "2026-12-16",
+      "cost": 50000,
+      "address": "2417 N Geneva Ter",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Sigma Builders",
+      "scope": "Basement"
+    },
+    {
+      "score": 60.4,
+      "issued": "2026-12-16",
+      "cost": 180000,
+      "address": "1600 S St Louis Ave",
+      "area": "North Lawndale",
+      "segment": "Residential",
+      "gc": "JSH Construction",
+      "scope": "Interior renovation; Garage / coach house"
+    },
+    {
+      "score": 60.4,
+      "issued": "2026-12-16",
+      "cost": 200000,
+      "address": "1040 N Lake Shore Dr",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "JMD Builders",
+      "scope": "Kitchen; Bathroom"
+    },
+    {
+      "score": 60.3,
+      "issued": "2026-12-09",
+      "cost": 375000,
+      "address": "10 S Dearborn St",
+      "area": "Loop",
+      "segment": "Mixed / not clear",
+      "gc": "Clune Construction L P",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 60.2,
+      "issued": "2026-12-02",
+      "cost": 50000,
+      "address": "9249 S Halsted St",
+      "area": "Washington Heights",
+      "segment": "Commercial",
+      "gc": "L M Construction Group",
+      "scope": "Kitchen; Violation repair"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 80000,
+      "address": "4205 W Cullerton St",
+      "area": "North Lawndale",
+      "segment": "Residential",
+      "gc": "A E A General Contractors",
+      "scope": "Basement; Interior renovation; Masonry / tuckpoint"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 150000,
+      "address": "200 N La Salle St",
+      "area": "Loop",
+      "segment": "Mixed / not clear",
+      "gc": "Onni Contracting Chicago",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 300000,
+      "address": "44 E Superior St",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "Aligned Construction",
+      "scope": "Interior renovation; Porch / deck"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 100000,
+      "address": "4531 W Washington Blvd",
+      "area": "West Garfield Park",
+      "segment": "Mixed / not clear",
+      "gc": "Griggs Mitchell Alma OF IL",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 130000,
+      "address": "2001 N Clark St",
+      "area": "Lincoln Park",
+      "segment": "Mixed / not clear",
+      "gc": "Demarsh Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 175000,
+      "address": "20 N Wacker Dr",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Interior Alterations",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.9,
+      "issued": "2026-12-11",
+      "cost": 100000,
+      "address": "2211 N Milwaukee Ave",
+      "area": "Logan Square",
+      "segment": "Commercial",
+      "gc": "Keaton Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 59.2,
+      "issued": "2026-12-22",
+      "cost": 500000,
+      "address": "7400 S Michigan Ave",
+      "area": "Greater Grand Crossing",
+      "segment": "Commercial",
+      "gc": "97 Group",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 59.2,
+      "issued": "2026-12-22",
+      "cost": 630000,
+      "address": "161 N Clark St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Onni Contracting Chicago",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 100000,
+      "address": "1530 N Hoyne Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Arete Renovators",
+      "scope": "Addition"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 200000,
+      "address": "3256 W Bryn Mawr Ave",
+      "area": "North Park",
+      "segment": "Commercial",
+      "gc": "Line AND Level",
+      "scope": "Kitchen; Bathroom; Interior renovation"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 93340,
+      "address": "1600 W Jonquil Ter",
+      "area": "Rogers Park",
+      "segment": "Mixed / not clear",
+      "gc": "Fresh Coast Solar",
+      "scope": "Roof"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 100000,
+      "address": "1822 W Leland Ave",
+      "area": "Lincoln Square",
+      "segment": "Residential",
+      "gc": "Centro Realty Development Group",
+      "scope": "Kitchen; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 323000,
+      "address": "10451 S St Louis Ave",
+      "area": "Mount Greenwood",
+      "segment": "Residential",
+      "gc": "Leonard SON Construction",
+      "scope": "Basement; Addition; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 50000,
+      "address": "9621 S Cottage Grove Ave",
+      "area": "Pullman",
+      "segment": "Commercial",
+      "gc": "A L L Masonry Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 120000,
+      "address": "5414 S Carpenter St",
+      "area": "New City",
+      "segment": "Residential",
+      "gc": "Shark Agency BDA Shark Builder",
+      "scope": "Basement; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 100000,
+      "address": "6911 S Jeffery Blvd",
+      "area": "South Shore",
+      "segment": "Residential",
+      "gc": "Beta Blue",
+      "scope": "Basement; Addition; Interior renovation; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 275000,
+      "address": "5809 N Rogers Ave",
+      "area": "North Park",
+      "segment": "Residential",
+      "gc": "PRO Builders",
+      "scope": "New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 59.1,
+      "issued": "2026-12-15",
+      "cost": 200000,
+      "address": "1235 W Henderson St",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Jack Stone",
+      "scope": "Kitchen; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 59.0,
+      "issued": "2026-12-08",
+      "cost": 1000000,
+      "address": "7808 S Halsted St",
+      "area": "Auburn Gresham",
+      "segment": "Mixed / not clear",
+      "gc": "Paul Borg Construction",
+      "scope": "Addition"
+    },
+    {
+      "score": 58.9,
+      "issued": "2026-12-01",
+      "cost": 280000,
+      "address": "6334 S Austin Ave",
+      "area": "Clearing",
+      "segment": "Residential",
+      "gc": "Danny S Construction Group",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 58.7,
+      "issued": "2026-12-17",
+      "cost": 600000,
+      "address": "151 N Franklin St",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Reed Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 58.6,
+      "issued": "2026-12-10",
+      "cost": 100000,
+      "address": "10012 S Western Ave",
+      "area": "Beverly",
+      "segment": "Commercial",
+      "gc": "Brandenburger Plumbing",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 58.6,
+      "issued": "2026-12-10",
+      "cost": 75000,
+      "address": "11819 S Lowe Ave",
+      "area": "West Pullman",
+      "segment": "Residential",
+      "gc": "DO IT ALL Construction Realty",
+      "scope": "Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 58.6,
+      "issued": "2026-12-10",
+      "cost": 75000,
+      "address": "638 W Arlington Pl",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Winslow Development Group",
+      "scope": "Basement"
+    },
+    {
+      "score": 58.6,
+      "issued": "2026-12-10",
+      "cost": 70000,
+      "address": "5422 N Paulina St",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "ZDA Remodeling",
+      "scope": "Basement; Interior renovation; Porch / deck"
+    },
+    {
+      "score": 58.6,
+      "issued": "2026-12-10",
+      "cost": 350000,
+      "address": "633 N St Clair St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Freedom Contracting Group Incorporated",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 57.9,
+      "issued": "2026-12-21",
+      "cost": 400000,
+      "address": "501 W 42Nd St",
+      "area": "New City",
+      "segment": "Residential",
+      "gc": "Kasper Development",
+      "scope": "Garage / coach house"
+    },
+    {
+      "score": 57.9,
+      "issued": "2026-12-21",
+      "cost": 408700,
+      "address": "445 W Erie St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Aligned Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 115000,
+      "address": "3224 S Prairie Ave",
+      "area": "Douglas",
+      "segment": "Residential",
+      "gc": "Mayaguez Solutions",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 190000,
+      "address": "1900 S Wabash Ave",
+      "area": "Near South Side",
+      "segment": "Commercial",
+      "gc": "JBM Roofing",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 348000,
+      "address": "2004 N Pulaski Rd",
+      "area": "Hermosa",
+      "segment": "Mixed / not clear",
+      "gc": "Chicago Remodel",
+      "scope": "Basement"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 120000,
+      "address": "4341 W Adams St",
+      "area": "West Garfield Park",
+      "segment": "Residential",
+      "gc": "ALL Trades Home Improvement Hvac Electrical Comp",
+      "scope": "Bathroom; Basement"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 50000,
+      "address": "1538 N Wells St",
+      "area": "Near North Side",
+      "segment": "Mixed / not clear",
+      "gc": "PMD Builds",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 100000,
+      "address": "2455 N Janssen Ave",
+      "area": "Lincoln Park",
+      "segment": "Mixed / not clear",
+      "gc": "Mccarthy Construction",
+      "scope": "Porch / deck; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 100000,
+      "address": "111 E Chestnut St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "MD Commercial Services",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 57.8,
+      "issued": "2026-12-14",
+      "cost": 50000,
+      "address": "226 W 24Th St",
+      "area": "Armour Square",
+      "segment": "Residential",
+      "gc": "BZ Construction AND Management",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 57.4,
+      "issued": "2026-12-16",
+      "cost": 485000,
+      "address": "4218 N Ridgeway Ave",
+      "area": "Irving Park",
+      "segment": "Residential",
+      "gc": "Campbell General Construction",
+      "scope": "Basement; New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 57.3,
+      "issued": "2026-12-09",
+      "cost": 200000,
+      "address": "6817 S Kildare Ave",
+      "area": "West Lawn",
+      "segment": "Residential",
+      "gc": "Wabash Contractors",
+      "scope": "Addition; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 57.3,
+      "issued": "2026-12-09",
+      "cost": 180000,
+      "address": "1637 S Jefferson St",
+      "area": "Lower West Side",
+      "segment": "Residential",
+      "gc": "Chicago Building Group",
+      "scope": "Garage / coach house"
+    },
+    {
+      "score": 57.3,
+      "issued": "2026-12-09",
+      "cost": 125000,
+      "address": "125 N Hoyne Ave",
+      "area": "Near West Side",
+      "segment": "Mixed / not clear",
+      "gc": "Ground Zero Consulting",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 57.3,
+      "issued": "2026-12-09",
+      "cost": 225000,
+      "address": "125 N Hoyne Ave",
+      "area": "Near West Side",
+      "segment": "Mixed / not clear",
+      "gc": "Ground Zero Consulting",
+      "scope": "Addition; Interior renovation"
+    },
+    {
+      "score": 57.3,
+      "issued": "2026-12-09",
+      "cost": 225000,
+      "address": "141 W 113Th Pl",
+      "area": "Roseland",
+      "segment": "Residential",
+      "gc": "MR Mighty Electric",
+      "scope": "Multi-unit"
+    },
+    {
+      "score": 56.8,
+      "issued": "2026-12-04",
+      "cost": 75000,
+      "address": "8549 S Kingston Ave",
+      "area": "South Chicago",
+      "segment": "Residential",
+      "gc": "ONE Horizon Construction",
+      "scope": "Interior renovation; Garage / coach house"
+    },
+    {
+      "score": 56.1,
+      "issued": "2026-12-15",
+      "cost": 728000,
+      "address": "1021 W Armitage Ave",
+      "area": "Lincoln Park",
+      "segment": "Commercial",
+      "gc": "LG Commercial",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 56.0,
+      "issued": "2026-12-08",
+      "cost": 100000,
+      "address": "333 W Wolf Point Plz",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Kern Konstruction AN Illinois",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 54.8,
+      "issued": "2026-12-14",
+      "cost": 650000,
+      "address": "3549 W Lexington St",
+      "area": "East Garfield Park",
+      "segment": "Residential",
+      "gc": "Inherent L3C",
+      "scope": "Multi-unit; Porch / deck"
+    },
+    {
+      "score": 54.8,
+      "issued": "2026-12-14",
+      "cost": 550000,
+      "address": "2118 W Fletcher St",
+      "area": "North Center",
+      "segment": "Residential",
+      "gc": "North Shore Housing",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 60000,
+      "address": "6148 N Talman Ave",
+      "area": "West Ridge",
+      "segment": "Residential",
+      "gc": "Quality Brothers Remodeling AND Maintenance",
+      "scope": "Basement; Garage / coach house"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 150000,
+      "address": "3214 S Green St",
+      "area": "Bridgeport",
+      "segment": "Mixed / not clear",
+      "gc": "TMC Builders",
+      "scope": "Basement; Porch / deck; Masonry / tuckpoint"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 200000,
+      "address": "6327 S Eberhart Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Dantuma Group",
+      "scope": "Multi-unit"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 200000,
+      "address": "6833 S Bishop St",
+      "area": "West Englewood",
+      "segment": "Residential",
+      "gc": "Dantuma Group",
+      "scope": "Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 50000,
+      "address": "11105 S Kedzie Ave",
+      "area": "Mount Greenwood",
+      "segment": "Commercial",
+      "gc": "Brandenburger Plumbing",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 100000,
+      "address": "638 W Arlington Pl",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Winslow Development Group",
+      "scope": "Basement; Interior renovation; Masonry / tuckpoint"
+    },
+    {
+      "score": 54.7,
+      "issued": "2026-12-07",
+      "cost": 200542,
+      "address": "500 W Madison St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Kern Konstruction AN Illinois",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 54.5,
+      "issued": "2026-12-23",
+      "cost": 1000000,
+      "address": "3649 W Division St",
+      "area": "Humboldt Park",
+      "segment": "Commercial",
+      "gc": "1220",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 54.2,
+      "issued": "2026-12-02",
+      "cost": 120000,
+      "address": "6941 S Damen Ave",
+      "area": "West Englewood",
+      "segment": "Residential",
+      "gc": "First Midwest Remodeling",
+      "scope": "Basement; Single-family mention"
+    },
+    {
+      "score": 54.2,
+      "issued": "2026-12-02",
+      "cost": 50000,
+      "address": "3434 W 26Th St",
+      "area": "South Lawndale",
+      "segment": "Commercial",
+      "gc": "Infocus Builders",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 54.0,
+      "issued": "2026-12-18",
+      "cost": 500000,
+      "address": "900 W Bliss St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Imageone Industries",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 97000,
+      "address": "7940 S Ashland Ave",
+      "area": "Auburn Gresham",
+      "segment": "Commercial",
+      "gc": "Agmaplus",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 250000,
+      "address": "8923 S Exchange Ave",
+      "area": "South Chicago",
+      "segment": "Residential",
+      "gc": "MN Mavridis Constructions",
+      "scope": "Basement; Interior renovation; Multi-unit"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 280000,
+      "address": "6130 W Belmont Ave",
+      "area": "Dunning",
+      "segment": "Commercial",
+      "gc": "Infinity Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 300000,
+      "address": "6546 S University Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Exterplexy",
+      "scope": "Multi-unit; Masonry / tuckpoint"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 75000,
+      "address": "900 E 131St St",
+      "area": "Riverdale",
+      "segment": "Residential",
+      "gc": "Koal Hvac",
+      "scope": "Interior renovation; Single-family mention"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 50000,
+      "address": "5146 W Grand Ave",
+      "area": "Belmont Cragin",
+      "segment": "Mixed / not clear",
+      "gc": "Arch Scale",
+      "scope": "Basement; Violation repair"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 75000,
+      "address": "7749 S Constance Ave",
+      "area": "South Shore",
+      "segment": "Residential",
+      "gc": "Mindful Construction",
+      "scope": "Bathroom; Multi-unit"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 200000,
+      "address": "3078 W Palmer Blvd",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Highgate Builders",
+      "scope": "Addition; Interior renovation; Multi-unit; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 80000,
+      "address": "2630 W Winnemac Ave",
+      "area": "Lincoln Square",
+      "segment": "Residential",
+      "gc": "Avila General Construction Incorporated",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 118000,
+      "address": "846 W Webster Ave",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "J M Elite Renovations",
+      "scope": "Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 53.9,
+      "issued": "2026-12-11",
+      "cost": 130000,
+      "address": "4733 N Western Ave",
+      "area": "Lincoln Square",
+      "segment": "Commercial",
+      "gc": "LEE Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 53.2,
+      "issued": "2026-12-22",
+      "cost": 400000,
+      "address": "520 N Laramie Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Jaes Investment",
+      "scope": "Basement; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 52.6,
+      "issued": "2026-12-10",
+      "cost": 200000,
+      "address": "1432 N Astor St",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "4 Star Builders",
+      "scope": "Basement; Addition; Garage / coach house"
+    },
+    {
+      "score": 52.6,
+      "issued": "2026-12-10",
+      "cost": 250000,
+      "address": "622 W 48Th Pl",
+      "area": "New City",
+      "segment": "Residential",
+      "gc": "Precision Construction Flooring",
+      "scope": "Basement; Interior renovation; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 52.6,
+      "issued": "2026-12-10",
+      "cost": 150000,
+      "address": "5232 S Lotus Ave",
+      "area": "Garfield Ridge",
+      "segment": "Residential",
+      "gc": "Dream Home Builders",
+      "scope": "Basement; Single-family mention; Violation repair"
+    },
+    {
+      "score": 52.5,
+      "issued": "2026-12-03",
+      "cost": 600000,
+      "address": "412 N Wells St",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Development Solutions",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 51.9,
+      "issued": "2026-12-21",
+      "cost": 500000,
+      "address": "1428 N State Pkwy",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "Midwest Heritage Builders",
+      "scope": "Basement; Interior renovation; Single-family mention; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 51.6,
+      "issued": "2026-11-30",
+      "cost": 250000,
+      "address": "334 N Avers Ave",
+      "area": "West Garfield Park",
+      "segment": "Residential",
+      "gc": "Eelie Construction",
+      "scope": "Basement; Interior renovation; Multi-unit"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 56000,
+      "address": "3051 N Austin Ave",
+      "area": "Belmont Cragin",
+      "segment": "Residential",
+      "gc": "Greystone Welding USA",
+      "scope": "Interior renovation; Multi-unit"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 200000,
+      "address": "1127 N Sacramento Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Mariottini",
+      "scope": "Garage / coach house"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 60000,
+      "address": "4959 S Ashland Ave",
+      "area": "New City",
+      "segment": "Mixed / not clear",
+      "gc": "PNC Remodeling",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 300000,
+      "address": "5043 N Troy St",
+      "area": "Albany Park",
+      "segment": "Residential",
+      "gc": "URG Construction",
+      "scope": "Basement; Interior renovation; Multi-unit; Porch / deck; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 50000,
+      "address": "4316 S Wells St",
+      "area": "Fuller Park",
+      "segment": "Residential",
+      "gc": "Jaamm Properties",
+      "scope": "Interior renovation; Violation repair"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 75000,
+      "address": "1513 N Wells St",
+      "area": "Near North Side",
+      "segment": "Mixed / not clear",
+      "gc": "Gallant Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 200000,
+      "address": "5439 N Kenmore Ave",
+      "area": "Edgewater",
+      "segment": "Mixed / not clear",
+      "gc": "Borek DBA Borek Renovation",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 51.3,
+      "issued": "2026-12-09",
+      "cost": 60000,
+      "address": "5731 N Central Ave",
+      "area": "Jefferson Park",
+      "segment": "Commercial",
+      "gc": "Epic Architecture Construction Development IN",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 50.9,
+      "issued": "2026-12-11",
+      "cost": 450000,
+      "address": "1814 S Washtenaw Ave",
+      "area": "North Lawndale",
+      "segment": "Residential",
+      "gc": "Keos Realty",
+      "scope": "Multi-unit; Porch / deck"
+    },
+    {
+      "score": 50.9,
+      "issued": "2026-12-11",
+      "cost": 375000,
+      "address": "5502 W Warwick Ave",
+      "area": "Portage Park",
+      "segment": "Residential",
+      "gc": "STX Construction Plumbing",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 50.8,
+      "issued": "2026-12-04",
+      "cost": 325000,
+      "address": "5517 N Mont Clare Ave",
+      "area": "Norwood Park",
+      "segment": "Residential",
+      "gc": "Cahill Builders",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 50.8,
+      "issued": "2026-12-04",
+      "cost": 325000,
+      "address": "5521 N Mont Clare Ave",
+      "area": "Norwood Park",
+      "segment": "Residential",
+      "gc": "Cahill Builders",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 50.1,
+      "issued": "2026-12-15",
+      "cost": 500000,
+      "address": "180 E Pearson St",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "Rulets Construction Incorporated",
+      "scope": "Kitchen; Addition"
+    },
+    {
+      "score": 50.1,
+      "issued": "2026-12-15",
+      "cost": 385000,
+      "address": "224 S Michigan Ave",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Norcon",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 100000,
+      "address": "9151 S Ashland Ave",
+      "area": "Washington Heights",
+      "segment": "Mixed / not clear",
+      "gc": "Legc",
+      "scope": "Kitchen; Interior renovation; Roof"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 87000,
+      "address": "1221 E 72Nd Pl",
+      "area": "Greater Grand Crossing",
+      "segment": "Residential",
+      "gc": "Federal Rehab Services Incorporated",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 100000,
+      "address": "522 N Sawyer Ave",
+      "area": "Humboldt Park",
+      "segment": "Residential",
+      "gc": "IBF Property Development",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 120000,
+      "address": "2831 W Congress Pkwy",
+      "area": "East Garfield Park",
+      "segment": "Mixed / not clear",
+      "gc": "G I A Management",
+      "scope": "Basement; Masonry / tuckpoint"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 100000,
+      "address": "8212 S Morgan St",
+      "area": "Auburn Gresham",
+      "segment": "Residential",
+      "gc": "R Lara Property Ventures",
+      "scope": "Basement; Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 320000,
+      "address": "3315 S Wood St",
+      "area": "Mckinley Park",
+      "segment": "Residential",
+      "gc": "Total Construction GC",
+      "scope": "Porch / deck"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 200000,
+      "address": "1434 W Rascher Ave",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "Rebld General Contracting Consulting",
+      "scope": "Addition; Multi-unit; Garage / coach house"
+    },
+    {
+      "score": 50.0,
+      "issued": "2026-12-08",
+      "cost": 350000,
+      "address": "1347 N Wolcott Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Sarah Building Supply",
+      "scope": "Single-family mention; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 49.9,
+      "issued": "2026-12-01",
+      "cost": 750000,
+      "address": "2146 W Barry Ave",
+      "area": "North Center",
+      "segment": "Residential",
+      "gc": "Real View DD",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 49.9,
+      "issued": "2026-12-01",
+      "cost": 894571,
+      "address": "1145 S Delano Ct E",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Centre Construction Services",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 49.5,
+      "issued": "2026-12-03",
+      "cost": 76500,
+      "address": "549 W Randolph St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Arco Murray National Holdings",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 48.8,
+      "issued": "2026-12-14",
+      "cost": 450000,
+      "address": "2455 W Superior St",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Complete General Contractors",
+      "scope": "Addition; Interior renovation; Single-family mention; Multi-unit; Porch / deck; Roof"
+    },
+    {
+      "score": 48.8,
+      "issued": "2026-12-14",
+      "cost": 750000,
+      "address": "55 E Grand Ave",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Pepper Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 160000,
+      "address": "2515 S Archer Ave",
+      "area": "Bridgeport",
+      "segment": "Mixed / not clear",
+      "gc": "Liuconstruction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 65000,
+      "address": "1901 W Wolfram St",
+      "area": "North Center",
+      "segment": "Mixed / not clear",
+      "gc": "D M Property Services",
+      "scope": "Basement; Porch / deck"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 150000,
+      "address": "1036 E Hyde Park Blvd",
+      "area": "Kenwood",
+      "segment": "Residential",
+      "gc": "NEW World Development Group",
+      "scope": "Multi-unit; Garage / coach house"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 300000,
+      "address": "2143 W Berteau Ave",
+      "area": "North Center",
+      "segment": "Residential",
+      "gc": "Wolcott Remodeling",
+      "scope": "Basement; Interior renovation; Multi-unit; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 60000,
+      "address": "1816 S Avers Ave",
+      "area": "North Lawndale",
+      "segment": "Mixed / not clear",
+      "gc": "D W Home Decor",
+      "scope": "Basement; Interior renovation; Porch / deck"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 175000,
+      "address": "11356 S Stewart Ave",
+      "area": "Roseland",
+      "segment": "Residential",
+      "gc": "Certified Solutions",
+      "scope": "Single-family mention"
+    },
+    {
+      "score": 48.7,
+      "issued": "2026-12-07",
+      "cost": 50000,
+      "address": "6534 S Stewart Ave",
+      "area": "Englewood",
+      "segment": "Residential",
+      "gc": "APC Construction",
+      "scope": "Roof; Masonry / tuckpoint"
+    },
+    {
+      "score": 48.6,
+      "issued": "2026-11-30",
+      "cost": 470000,
+      "address": "175 W Jackson Blvd",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "Centre Construction Services",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 48.6,
+      "issued": "2026-11-30",
+      "cost": 833690,
+      "address": "454 N Columbus Dr",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Allegiance Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 48.6,
+      "issued": "2026-11-30",
+      "cost": 410000,
+      "address": "454 N Columbus Dr",
+      "area": "Near North Side",
+      "segment": "Commercial",
+      "gc": "Allegiance Construction Group",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 48.2,
+      "issued": "2026-12-02",
+      "cost": 200000,
+      "address": "3853 N Janssen Ave",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "KEA Construction",
+      "scope": "Basement; Interior renovation; Multi-unit; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 48.2,
+      "issued": "2026-12-02",
+      "cost": 120000,
+      "address": "6146 S Parkside Ave",
+      "area": "Clearing",
+      "segment": "Residential",
+      "gc": "Revival Home Remodeling",
+      "scope": "Basement; Interior renovation"
+    },
+    {
+      "score": 48.2,
+      "issued": "2026-12-02",
+      "cost": 197800,
+      "address": "5037 N Sawyer Ave",
+      "area": "Albany Park",
+      "segment": "Residential",
+      "gc": "Budget Construction",
+      "scope": "Single-family mention; Porch / deck"
+    },
+    {
+      "score": 48.2,
+      "issued": "2026-12-02",
+      "cost": 89386,
+      "address": "4455 N Elston Ave",
+      "area": "Albany Park",
+      "segment": "Commercial",
+      "gc": "Imageone Industries",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 48.0,
+      "issued": "2026-12-18",
+      "cost": 1000000,
+      "address": "3047 W Wabansia Ave",
+      "area": "Humboldt Park",
+      "segment": "Residential",
+      "gc": "H Madrigal Construction",
+      "scope": "Porch / deck; Roof"
+    },
+    {
+      "score": 48.0,
+      "issued": "2026-12-18",
+      "cost": 375000,
+      "address": "1636 N Bell Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "O Hara Construction",
+      "scope": "Addition; Single-family mention; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 48.0,
+      "issued": "2026-12-18",
+      "cost": 650000,
+      "address": "5441 N Magnolia Ave",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "John Downes Construction",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 48.0,
+      "issued": "2026-12-18",
+      "cost": 500000,
+      "address": "2948 S Bonaparte St",
+      "area": "Bridgeport",
+      "segment": "Residential",
+      "gc": "Crescenta Contracting",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 46.9,
+      "issued": "2026-12-01",
+      "cost": 150000,
+      "address": "2134 N Clifton Ave",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "WZ Home Improvement",
+      "scope": "Basement; Addition; Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 46.9,
+      "issued": "2026-12-01",
+      "cost": 100000,
+      "address": "1400 S Dusable Lake Shore Dr Sb",
+      "area": "Near South Side",
+      "segment": "Commercial",
+      "gc": "Grace Construction Group",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 46.7,
+      "issued": "2026-12-17",
+      "cost": 455750,
+      "address": "1930 W Montrose Ave",
+      "area": "Lincoln Square",
+      "segment": "Mixed / not clear",
+      "gc": "ON Point Design Build",
+      "scope": "Basement"
+    },
+    {
+      "score": 46.7,
+      "issued": "2026-12-17",
+      "cost": 1000000,
+      "address": "4510 S Damen Ave",
+      "area": "New City",
+      "segment": "Commercial",
+      "gc": "Unified Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 46.7,
+      "issued": "2026-12-17",
+      "cost": 400000,
+      "address": "4134 W School St",
+      "area": "Irving Park",
+      "segment": "Residential",
+      "gc": "Renovation Coach",
+      "scope": "Single-family mention; Multi-unit; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 45.6,
+      "issued": "2026-11-30",
+      "cost": 200000,
+      "address": "3401 N California Ave",
+      "area": "Avondale",
+      "segment": "Commercial",
+      "gc": "Keaton Construction",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 45.6,
+      "issued": "2026-11-30",
+      "cost": 60000,
+      "address": "2717 W 59Th St",
+      "area": "Chicago Lawn",
+      "segment": "Mixed / not clear",
+      "gc": "Kaldero Construction Painting",
+      "scope": "Basement"
+    },
+    {
+      "score": 45.4,
+      "issued": "2026-12-16",
+      "cost": 354000,
+      "address": "310 N Peoria St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Mint Renovation",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 45.2,
+      "issued": "2026-12-02",
+      "cost": 800000,
+      "address": "174 N Michigan Ave",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "WF Construction Management",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 45.2,
+      "issued": "2026-12-02",
+      "cost": 680000,
+      "address": "174 N Michigan Ave",
+      "area": "Loop",
+      "segment": "Commercial",
+      "gc": "WF Construction Management",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 44.9,
+      "issued": "2026-12-11",
+      "cost": 775891,
+      "address": "4225 S Calumet Ave",
+      "area": "Grand Boulevard",
+      "segment": "Residential",
+      "gc": "Crown Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 44.8,
+      "issued": "2026-12-04",
+      "cost": 50000,
+      "address": "1400 S Lake Shore Dr",
+      "area": "Near South Side",
+      "segment": "Mixed / not clear",
+      "gc": "Stanton Mechanical",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 44.8,
+      "issued": "2026-12-04",
+      "cost": 90000,
+      "address": "5226 N Magnolia Ave",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "Mega Consulting",
+      "scope": "Interior renovation; Single-family mention"
+    },
+    {
+      "score": 44.8,
+      "issued": "2026-12-04",
+      "cost": 350000,
+      "address": "5020 S Princeton Ave",
+      "area": "Fuller Park",
+      "segment": "Residential",
+      "gc": "Buildher Construction",
+      "scope": "Basement; New single-family; Garage / coach house"
+    },
+    {
+      "score": 44.8,
+      "issued": "2026-12-04",
+      "cost": 50000,
+      "address": "8131 W Rascher Ave",
+      "area": "Norwood Park",
+      "segment": "Residential",
+      "gc": "Russo S Pool Installation Services",
+      "scope": "New single-family; Garage / coach house"
+    },
+    {
+      "score": 44.1,
+      "issued": "2026-12-15",
+      "cost": 800000,
+      "address": "211 N Harbor Dr",
+      "area": "Loop",
+      "segment": "Residential",
+      "gc": "CI Design Build",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 43.9,
+      "issued": "2026-12-01",
+      "cost": 450000,
+      "address": "2236 W 23Rd Pl",
+      "area": "Lower West Side",
+      "segment": "Residential",
+      "gc": "Fargo Group",
+      "scope": "Basement; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 43.5,
+      "issued": "2026-12-03",
+      "cost": 50000,
+      "address": "6054 W School St",
+      "area": "Dunning",
+      "segment": "Residential",
+      "gc": "A 1 Development",
+      "scope": "Basement; Multi-unit"
+    },
+    {
+      "score": 43.5,
+      "issued": "2026-12-03",
+      "cost": 60000,
+      "address": "7331 S Clyde Ave",
+      "area": "South Shore",
+      "segment": "Residential",
+      "gc": "Tony S Construction Services",
+      "scope": "Basement; Interior renovation; Single-family mention"
+    },
+    {
+      "score": 43.5,
+      "issued": "2026-12-03",
+      "cost": 225000,
+      "address": "1925 W Cortland St",
+      "area": "Logan Square",
+      "segment": "Mixed / not clear",
+      "gc": "House Plant",
+      "scope": "Roof"
+    },
+    {
+      "score": 43.5,
+      "issued": "2026-12-03",
+      "cost": 175000,
+      "address": "4027 W 26Th St",
+      "area": "South Lawndale",
+      "segment": "Commercial",
+      "gc": "Corisco Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 43.5,
+      "issued": "2026-12-03",
+      "cost": 200000,
+      "address": "4312 W Cullerton St",
+      "area": "North Lawndale",
+      "segment": "Mixed / not clear",
+      "gc": "DC Constructions",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 42.8,
+      "issued": "2026-12-14",
+      "cost": 720000,
+      "address": "1940 W 33Rd St",
+      "area": "Mckinley Park",
+      "segment": "Commercial",
+      "gc": "Anderson Pump Services",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 42.8,
+      "issued": "2026-12-14",
+      "cost": 500000,
+      "address": "350 N Canal St",
+      "area": "Near West Side",
+      "segment": "Commercial",
+      "gc": "Chas Bender",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 42.8,
+      "issued": "2026-12-14",
+      "cost": 477326,
+      "address": "420 N Ridgeway Ave",
+      "area": "Humboldt Park",
+      "segment": "Residential",
+      "gc": "Griffin Building Construction",
+      "scope": "Basement; Porch / deck"
+    },
+    {
+      "score": 42.2,
+      "issued": "2026-12-02",
+      "cost": 250000,
+      "address": "2908 W Morse Ave",
+      "area": "West Ridge",
+      "segment": "Residential",
+      "gc": "Wolf Developers",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 42.2,
+      "issued": "2026-12-02",
+      "cost": 150000,
+      "address": "10727 S Michigan Ave",
+      "area": "Roseland",
+      "segment": "Residential",
+      "gc": "Mighty MEN Builders",
+      "scope": "Basement; Masonry / tuckpoint"
+    },
+    {
+      "score": 42.2,
+      "issued": "2026-12-02",
+      "cost": 100000,
+      "address": "11950 S Union Ave",
+      "area": "West Pullman",
+      "segment": "Residential",
+      "gc": "Comstock Construction",
+      "scope": "Interior renovation; Porch / deck; Masonry / tuckpoint"
+    },
+    {
+      "score": 40.9,
+      "issued": "2026-12-01",
+      "cost": 250000,
+      "address": "4959 S Greenwood Ave",
+      "area": "Kenwood",
+      "segment": "Residential",
+      "gc": "Gagg Construction",
+      "scope": "Single-family mention"
+    },
+    {
+      "score": 40.9,
+      "issued": "2026-12-01",
+      "cost": 250000,
+      "address": "4251 W Fullerton Ave",
+      "area": "Hermosa",
+      "segment": "Commercial",
+      "gc": "Marquez Contractors",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 40.9,
+      "issued": "2026-12-01",
+      "cost": 350000,
+      "address": "8755 S Harper Ave",
+      "area": "Calumet Heights",
+      "segment": "Residential",
+      "gc": "Click Development",
+      "scope": "Basement; Interior renovation; Multi-unit; Masonry / tuckpoint"
+    },
+    {
+      "score": 40.9,
+      "issued": "2026-12-01",
+      "cost": 175000,
+      "address": "7813 S Evans Ave",
+      "area": "Greater Grand Crossing",
+      "segment": "Residential",
+      "gc": "Matylac Development NO 2",
+      "scope": "Multi-unit; Roof"
+    },
+    {
+      "score": 40.5,
+      "issued": "2026-12-03",
+      "cost": 800000,
+      "address": "5513 N Glenwood Ave",
+      "area": "Edgewater",
+      "segment": "Residential",
+      "gc": "Formlinea",
+      "scope": "Basement; Interior renovation; Garage / coach house"
+    },
+    {
+      "score": 40.5,
+      "issued": "2026-12-03",
+      "cost": 700000,
+      "address": "2053 N Milwaukee Ave",
+      "area": "Logan Square",
+      "segment": "Commercial",
+      "gc": "Macon Construction Group",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 250000,
+      "address": "4531 N Broadway",
+      "area": "Uptown",
+      "segment": "Commercial",
+      "gc": "Bushman Construction Management Incorporated",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 100000,
+      "address": "3148 S Giles Ave",
+      "area": "Douglas",
+      "segment": "Residential",
+      "gc": "MJZ Home Design",
+      "scope": "Basement; Interior renovation; Single-family mention; Porch / deck"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 300000,
+      "address": "3360 N Nagle Ave",
+      "area": "Dunning",
+      "segment": "Residential",
+      "gc": "Alliance Disaster Kleenup",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 264000,
+      "address": "6317 N Broadway",
+      "area": "Edgewater",
+      "segment": "Mixed / not clear",
+      "gc": "Staalsen Construction",
+      "scope": "Porch / deck; Roof"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 55000,
+      "address": "12849 S Saginaw Ave",
+      "area": "Hegewisch",
+      "segment": "Residential",
+      "gc": "Home Services Direct",
+      "scope": "Single-family mention; Garage / coach house"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 80000,
+      "address": "1328 S Harding Ave",
+      "area": "North Lawndale",
+      "segment": "Residential",
+      "gc": "Building Solutions Tech",
+      "scope": "Basement; Multi-unit; Masonry / tuckpoint"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 50000,
+      "address": "1573 N Milwaukee Ave",
+      "area": "West Town",
+      "segment": "Commercial",
+      "gc": "Ying Chang",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 39.6,
+      "issued": "2026-11-30",
+      "cost": 50000,
+      "address": "1857 W Chicago Ave",
+      "area": "West Town",
+      "segment": "Mixed / not clear",
+      "gc": "Chilab Studio",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 39.2,
+      "issued": "2026-12-02",
+      "cost": 450000,
+      "address": "1826 S Fairfield Ave",
+      "area": "North Lawndale",
+      "segment": "Residential",
+      "gc": "Keos Realty",
+      "scope": "Multi-unit; Porch / deck"
+    },
+    {
+      "score": 38.9,
+      "issued": "2026-12-11",
+      "cost": 528000,
+      "address": "2852 W Flournoy St",
+      "area": "East Garfield Park",
+      "segment": "Residential",
+      "gc": "Shannonside Development",
+      "scope": "Multi-unit"
+    },
+    {
+      "score": 38.9,
+      "issued": "2026-12-11",
+      "cost": 732182,
+      "address": "2541 W Walton St",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Globalgc",
+      "scope": "Basement; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 38.9,
+      "issued": "2026-12-11",
+      "cost": 500000,
+      "address": "180 E Pearson St",
+      "area": "Near North Side",
+      "segment": "Residential",
+      "gc": "Post Services",
+      "scope": "Interior renovation"
+    },
+    {
+      "score": 37.9,
+      "issued": "2026-12-01",
+      "cost": 380000,
+      "address": "1538 N Lorel Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Midland Home Builders",
+      "scope": "Basement; Multi-unit; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 37.6,
+      "issued": "2026-12-10",
+      "cost": 485000,
+      "address": "2331 N Talman Ave",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Property Adventures",
+      "scope": "Addition; Interior renovation"
+    },
+    {
+      "score": 37.6,
+      "issued": "2026-12-10",
+      "cost": 950000,
+      "address": "5122 N Leavitt St",
+      "area": "Lincoln Square",
+      "segment": "Residential",
+      "gc": "Concorp Remodeling",
+      "scope": "Basement; Multi-unit; Porch / deck; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 36.3,
+      "issued": "2026-12-09",
+      "cost": 500000,
+      "address": "11601 W Touhy Ave",
+      "area": "Ohare",
+      "segment": "Commercial",
+      "gc": "Arco Murray National Construction",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 36.3,
+      "issued": "2026-12-09",
+      "cost": 900000,
+      "address": "2231 N Burling St",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Archetype Homes",
+      "scope": "Basement; Addition; Interior renovation; Single-family mention; Porch / deck; Roof; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 35.0,
+      "issued": "2026-12-08",
+      "cost": 480000,
+      "address": "1904 N Albany Ave",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "AT Level",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 35.0,
+      "issued": "2026-12-08",
+      "cost": 600000,
+      "address": "3126 W Lyndale St",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Dream Craft Builders",
+      "scope": "Basement; Multi-unit; Porch / deck"
+    },
+    {
+      "score": 33.7,
+      "issued": "2026-12-07",
+      "cost": 579221,
+      "address": "1649 W Wolfram St",
+      "area": "Lake View",
+      "segment": "Residential",
+      "gc": "Urban Edge Group GC",
+      "scope": "Basement; New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 31.9,
+      "issued": "2026-12-01",
+      "cost": 500000,
+      "address": "50 N Pine Ave",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "A K S 1 IN Transport",
+      "scope": "Masonry / tuckpoint"
+    },
+    {
+      "score": 29.8,
+      "issued": "2026-12-04",
+      "cost": 701500,
+      "address": "1361 W Chicago Ave",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Great Lakes Building",
+      "scope": "Basement; Porch / deck"
+    },
+    {
+      "score": 27.2,
+      "issued": "2026-12-02",
+      "cost": 500000,
+      "address": "2020 W Superior St",
+      "area": "West Town",
+      "segment": "Residential",
+      "gc": "Adon Solutions",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 27.2,
+      "issued": "2026-12-02",
+      "cost": 1000000,
+      "address": "8 N Morgan St",
+      "area": "Near West Side",
+      "segment": "Mixed / not clear",
+      "gc": "DCS Midwest",
+      "scope": "No scope keyword in description"
+    },
+    {
+      "score": 27.2,
+      "issued": "2026-12-02",
+      "cost": 500000,
+      "address": "4725 W Fulton St",
+      "area": "Austin",
+      "segment": "Residential",
+      "gc": "Ivan S Exteriors",
+      "scope": "Basement; Multi-unit; Porch / deck; Garage / coach house; Masonry / tuckpoint"
+    },
+    {
+      "score": 27.2,
+      "issued": "2026-12-02",
+      "cost": 484725,
+      "address": "1822 N Wolcott Ave",
+      "area": "Logan Square",
+      "segment": "Residential",
+      "gc": "Wilmot Construction Incorporated",
+      "scope": "Basement; New single-family; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 25.9,
+      "issued": "2026-12-01",
+      "cost": 500000,
+      "address": "2943 W Belden Ave",
+      "area": "Logan Square",
+      "segment": "Mixed / not clear",
+      "gc": "Robak Construction",
+      "scope": "Basement; Addition; Interior renovation; Porch / deck; Garage / coach house"
+    },
+    {
+      "score": 25.9,
+      "issued": "2026-12-01",
+      "cost": 720000,
+      "address": "2342 N Janssen Ave",
+      "area": "Lincoln Park",
+      "segment": "Residential",
+      "gc": "Greater Services",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 25.9,
+      "issued": "2026-12-01",
+      "cost": 719000,
+      "address": "3815 N Seeley Ave",
+      "area": "North Center",
+      "segment": "Residential",
+      "gc": "Follyn Builders Developers",
+      "scope": "Basement; New single-family; Porch / deck; Roof; Garage / coach house"
+    },
+    {
+      "score": 24.6,
+      "issued": "2026-11-30",
+      "cost": 1000000,
+      "address": "1515 W Jackson Blvd",
+      "area": "Near West Side",
+      "segment": "Residential",
+      "gc": "Tinker AND Chance Construction",
+      "scope": "Single-family mention"
+    },
+    {
+      "score": 24.6,
+      "issued": "2026-11-30",
+      "cost": 850000,
+      "address": "6420 S Eberhart Ave",
+      "area": "Woodlawn",
+      "segment": "Residential",
+      "gc": "Capital Home Improvement",
+      "scope": "Multi-unit"
+    }
+  ]
+}
