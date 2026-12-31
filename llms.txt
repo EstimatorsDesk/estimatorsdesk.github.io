@@ -1,0 +1,21 @@
+# EstimatorsDesk
+
+Free contractor estimating tools and pay-once workbooks for small residential contractors. Built by Nick, a Preconstruction Manager. No subscription. Workbooks are Excel files; the Residential Starter, Growth, and Complete tiers were import-tested in Google Sheets on Dec 30, 2026 and calculated correctly. Other kits are not claimed for Google Sheets.
+
+## Free tools
+- Contractor Job Autopsy (job profit calculator, runs in browser, nothing sent or saved): https://estimatorsdesk.github.io/job-autopsy.html
+- Autopsia de trabajo (calculadora de ganancia real, en español): https://estimatorsdesk.github.io/es/autopsia-de-trabajo.html
+- Permit X-Ray Chicago sample (1,196 permits, Oct 1 to Dec 28, 2026, City of Chicago open data ydr8-5enu; split 671 residential, 330 commercial, 195 mixed or not clear from permit descriptions): https://estimatorsdesk.github.io/permit-xray-chicago.html
+
+## Workbooks (list prices, pay once, sold on Etsy)
+- Starter $19.99 list: estimating from your own rates plus client proposal
+- Growth $79 list: Starter plus job costing, estimated vs actual, forecast margin
+- Complete $149 list: Growth plus selections, allowances, alternates, invoice tracking
+- Compare tiers with real workbook screens: https://estimatorsdesk.github.io/workbooks.html
+
+## Methodology
+- Formulas, score definitions, data limits, and dated testing notes: https://estimatorsdesk.github.io/methodology.html
+
+## Key sample figures
+- Job Autopsy sample bathroom job: $15,800 collected, $904 net profit, 5.7% net margin, $7.66 per hour including unpaid owner hours, $16,689 next-bid price at 14% overhead and 10% target.
+- Permit X-Ray Chicago Q4 2026: 671 residential / 330 commercial / 195 mixed permits; top 10 residential GCs hold 13.6% of residential permits; buyer list 36 residential and 26 commercial GCs with 3+ permits in segment, median reported cost $180,000, median permit processing 69 days. Reported cost is applicant-reported, not contract price.

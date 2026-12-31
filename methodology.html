@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology: Job Autopsy and Permit X-Ray Formulas</title>
+<meta name="description" content="How EstimatorsDesk calculates job profit, next-bid price, and Permit X-Ray scores. Data sources, honest limits, and Dec 30, 2026 Excel and Google Sheets testing.">
+<link rel="canonical" href="https://estimatorsdesk.github.io/methodology.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Nick, EstimatorsDesk">
+<link rel="icon" type="image/png" href="/images/estimatorsdesk-favicon.png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EstimatorsDesk">
+<meta property="og:title" content="Methodology: Job Autopsy and Permit X-Ray Formulas">
+<meta property="og:description" content="How EstimatorsDesk calculates job profit, next-bid price, and Permit X-Ray scores. Data sources, honest limits, and Dec 30, 2026 Excel and Google Sheets testing.">
+<meta property="og:url" content="https://estimatorsdesk.github.io/methodology.html">
+<meta property="og:image" content="https://estimatorsdesk.github.io/images/estimatorsdesk-methodology-formulas-data-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EstimatorsDesk methodology: the math, in the open.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Methodology: Job Autopsy and Permit X-Ray Formulas">
+<meta name="twitter:description" content="How EstimatorsDesk calculates job profit, next-bid price, and Permit X-Ray scores. Data sources, honest limits, and Dec 30, 2026 Excel and Google Sheets testing.">
+<meta name="twitter:image" content="https://estimatorsdesk.github.io/images/estimatorsdesk-methodology-formulas-data-og.jpg">
+<meta name="twitter:image:alt" content="EstimatorsDesk methodology: the math, in the open.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EstimatorsDesk methodology: formulas, data, and testing", "author": {"@type": "Person", "name": "Nick", "jobTitle": "Preconstruction Manager"}, "publisher": {"@type": "Organization", "name": "EstimatorsDesk", "url": "https://estimatorsdesk.github.io/"}, "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://estimatorsdesk.github.io/methodology.html"}</script>
+<!-- ANALYTICS PLACEHOLDER: add GA4 measurement ID here after Nick creates/approves property. No tracking active. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/">Estimators<span>Desk</span></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="/job-autopsy.html">Job Autopsy</a><a href="/workbooks.html">Workbooks</a><a href="/permit-xray-chicago.html">Permit X-Ray</a><a href="/methodology.html" aria-current="page">Methodology</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Methodology</p>
+<h1>The math, in the open</h1>
+<p class="lede">Every number EstimatorsDesk shows should be checkable by the contractor reading it. Here are the formulas, the data source, the limits, and how the workbooks were tested. By Nick, Preconstruction Manager. Updated Dec 30, 2026.</p>
+</div></div>
+<main id="main"><div class="wrap">
+
+<section id="autopsy"><div class="sec-head"><h2>Job Autopsy formulas</h2></div>
+<p>The <a href="/job-autopsy.html">Job Autopsy</a> runs entirely in your browser with numbers you enter. Nothing is sent, saved, or tracked by the page.</p>
+<div class="scroll"><table>
+<tr><th scope="col">Figure</th><th scope="col">Formula</th></tr>
+<tr><td>Direct job cost</td><td>Materials, subs, rentals, permits, and dump fees, plus actual labor hours times your burdened labor rate</td></tr>
+<tr><td>Gross profit</td><td>Money collected minus direct job cost</td></tr>
+<tr><td>Overhead share</td><td>Money collected times your overhead percent. Overhead percent is your yearly overhead divided by yearly revenue</td></tr>
+<tr><td>Net profit</td><td>Gross profit minus overhead share</td></tr>
+<tr><td>True dollars per hour</td><td>Net profit divided by actual labor hours plus your unpaid owner hours</td></tr>
+<tr><td>Next-bid price</td><td>Direct job cost divided by (1 minus overhead percent minus target net percent). This is the price this exact job needed to leave your target after overhead</td></tr>
+<tr><td>Biggest leak</td><td>The larger of unbilled extras and extra labor hours past estimate times burdened rate, when it is material against your target shortfall. Overhead is a normal business cost, so it is never named the leak</td></tr>
+</table></div>
+<p>Worked sample, loaded on the page: $15,800 collected, $12,684 direct cost, $3,116 gross, $2,212 overhead at 14 percent, $904 net (5.7 percent margin), $7.66 per hour across 118 hours, next-bid price $16,689 at a 10 percent target. The $889 gap to that price and the $676 shortfall against target at the charged price are two views of the same hole, and the page now says so in plain words.</p>
+<p class="small">The calculator math is covered by 35 automated tests, sample job included, all passing as of Dec 30, 2026.</p>
+</section>
+
+<section id="permit"><div class="sec-head"><h2>Permit X-Ray data and scores</h2></div>
+<p>The <a href="/permit-xray-chicago.html">Chicago sample</a> is built from City of Chicago open data, Building Permits dataset ydr8-5enu, pulled Dec 29, 2026. The set is permits issued Oct 1 to Dec 28, 2026, renovation and alteration plus new construction, with applicant-reported cost from $25,000 to $1,000,000: 1,196 permits, split 671 residential, 330 commercial, and 195 mixed or not clear.</p>
+<ul class="ticks">
+<li><strong>Reported cost</strong> is what the applicant wrote on the permit. It ranks and sizes work. It is not a bid, a contract price, or anyone's margin, and it can be understated.</li>
+<li><strong>Residential and commercial are split and labeled:</strong> the city fields pulled carry no residential or commercial flag, so each permit is labeled from its own description, in order: mixed-use wording stays Mixed or not clear; an occupancy group decides next (R groups residential; A, B, E, F, H, I, M, S, and U groups commercial; both present stays Mixed); plain keywords decide the rest. No clear signal stays Mixed or not clear, 195 permits, rather than forcing a label. Segment labels were recomputed Dec 30, 2026 from stored 300-character description excerpts, so a signal past character 300 reads as not clear in this frozen sample. Downtown Loop office towers sit in the commercial tables: of the Loop permits in the band, 96 read commercial, 4 residential, 7 mixed.</li>
+<li><strong>Scope mentions</strong> are keywords found in the permit description. A mention is a clue, not proof of scope. A porch mention on a large permit usually means the description listed several items. Blank means no tracked keyword matched.</li>
+<li><strong>Contractor names</strong> are public record from permit contacts, normalized only for case, punctuation, and legal suffix. Two spellings of one firm can still split into two rows, so counts are a floor.</li>
+<li><strong>Owner names were removed.</strong> No phone, email, or contact enrichment. The city does not endorse this report.</li>
+</ul>
+<h3>Score formulas, disclosed</h3>
+<div class="scroll"><table>
+<tr><th scope="col">Score</th><th scope="col">How it is calculated</th></tr>
+<tr><td>Hot Pockets opportunity</td><td>(log10 of reported dollars in the community area, minus 4) times 25 times (1 minus the top GC share of permits in the area), residential permits only. High score means real money with no entrenched winner. It ranks areas; it is not a probability</td></tr>
+<tr><td>Chase List score</td><td>Recency up to 40 points, plus job-size fit up to 30, plus GC repeat activity up to 30. That is why two fresh Dec 28 permits score 100.0 ahead of larger but older work</td></tr>
+</table></div>
+<p>The chase list on the sample page carries all 312 rows (181 residential, 90 commercial, 41 mixed or not clear), searchable and filterable by segment. A named GC already has that permitted job; the list is who to sell to, partner with, or market around.</p>
+</section>
+
+<section id="testing"><div class="sec-head"><h2>Workbook testing, dated</h2></div>
+<p>Claims here are scoped to what was actually run, on the date it was run.</p>
+<div class="scroll"><table>
+<tr><th scope="col">Check</th><th scope="col">Result</th></tr>
+<tr><td>Google Sheets import, Dec 30, 2026</td><td>Residential Starter, Growth, and Complete imported as native Sheets. Every tab read (13, 17, and 22 tabs), zero formula errors. Typing a new rate in live Sheets recalculated the line ($16,908.71 to $20,000.00), direct cost, and bid price correctly</td></tr>
+<tr><td>Formula census</td><td>Starter 6,410 formulas, Growth 10,249, Complete 13,094, with zero error cells in the source files</td></tr>
+<tr><td>Recalculation check</td><td>All signed-off workbooks recalculated headlessly with zero true formula errors</td></tr>
+<tr><td>Not claimed</td><td>Google Sheets for kits outside the three Residential tiers, including Estimate Follow-Up. Those were not Sheets-tested, so no Sheets claim is made for them</td></tr>
+</table></div>
+<p>Workbook screens on this site are renders of the actual v4.2 files with the built-in sample job loaded. Sample names and numbers in those screens are sample data, labeled SAMPLE in the workbook itself.</p>
+</section>
+
+<section><div class="sec-head"><h2>Who is behind this, and how to reach us</h2></div>
+<p>EstimatorsDesk is built by Nick, a Preconstruction Manager, for small residential contractors who price their own work. The tools exist because the same three leaks show up on job after job: unbilled extras, hours past estimate, and bids that never carried overhead.</p>
+<p>There are no testimonials on this site because we will not invent them. Judge the free autopsy on your own finished job, check the Chicago sample against GCs and neighborhoods you already know, and read the formulas above before you spend a dollar.</p>
+<p>Questions about a workbook, before or after buying: <a href="https://www.etsy.com/listing/4578484769">message EstimatorsDesk through Etsy</a>, where the workbooks are sold and supported.</p>
+<p><a class="btn dark" href="/job-autopsy.html">Run the free Job Autopsy</a><a class="btn dark" href="/workbooks.html">Compare workbooks</a></p>
+</section>
+
+</div></main>
+<footer><div class="wrap">
+<div class="cols">
+<div><h3>EstimatorsDesk</h3>
+<p>Free tools and pay-once workbooks for small residential contractors. Built by Nick, a Preconstruction Manager, for contractors who want the real number before they send the bid.</p>
+<p>Questions about a workbook? <a href="https://www.etsy.com/listing/4578484769">Message EstimatorsDesk through Etsy</a>, where the workbooks are sold and supported.</p></div>
+<div><h3>Free tools</h3><ul>
+<li><a href="/job-autopsy.html">Contractor Job Autopsy</a></li>
+<li><a href="/es/autopsia-de-trabajo.html">Autopsia de trabajo (español)</a></li>
+<li><a href="/permit-xray-chicago.html">Permit X-Ray: Chicago sample</a></li>
+</ul></div>
+<div><h3>Workbooks and method</h3><ul>
+<li><a href="/workbooks.html">Starter, Growth, and Complete</a></li>
+<li><a href="/methodology.html">Methodology and testing</a></li>
+<li><a href="https://www.etsy.com/listing/4578484769">Growth Job Costing on Etsy</a></li>
+</ul></div>
+</div>
+<p class="legal">Planning math only, not accounting, tax, legal, or estimating advice. Permit data is public and applicant-reported; verify before you sell or bid. Prices on this site are list prices; check Etsy for the current price and any sale.</p>
+</div></footer>
+</body>
+</html>
